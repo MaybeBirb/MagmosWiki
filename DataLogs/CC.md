@@ -23,9 +23,11 @@ Sergeant Major, an Executive Officer, and an MDF War Council member.
 > 
 > WC: `I... came here to this battleground to discuss some form of compromise.`
 > 
-> SM: To save your skin, mr. spineless.
+> SM: Ain't that convenient. Willing to talk when you're caught and your neck's on the line.
+>
+> WC: `I came out here of my own volition, Sergeant Major. I 'caught' you more than you caught me.`
 > 
-> EO: I thought surrender was dishonorable for the Magmosians. What changed?
+> EO: Mm. I thought surrender was dishonorable for the Magmosians. What changed?
 > 
 > WC: `We've lost over three quarters of our people- MY people, in the last three years. What changed is that we really don't want to be the last Magmosians to ever live.`
 > 
@@ -33,7 +35,7 @@ Sergeant Major, an Executive Officer, and an MDF War Council member.
 > 
 > EO: This might be our only chance for a compromise. What's your plan.
 > 
-> WC: `Some in the council, and the populace, believe this war is... lost, already. I had hoped to speak with the PCA, and then with the Council to voice... less aggressive ideas.`
+> WC: `There are some in the council that know the war is already lost. Enough to have at least some influence. I want to at least hear out `
 > 
 > SM: He's talking out of his ass, you lot wouldn't know peace if it kissed ya—
 > 
