@@ -316,4 +316,4 @@ I won't pretend to be surprised. It could never be the Falorians; those self-rig
 ...Which would be good. Maybe finally put their arms to some use that isn't inventing cleaner glass for the thousandth time. If their f^cking *ancient* religion didn't command [???]ing, we would probably be exactly the same anyway.
 ```
 
-[Click here for unique log instead.](/cc.md)
+[Click here for unique log instead.](CC.md)
