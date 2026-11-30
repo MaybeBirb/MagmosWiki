@@ -1,8 +1,10 @@
-***Close Call***
+## Close Call
 ```
 ----------------
-Video log found while surveying an old Magmosian city, recovered from a red-and-orange camo LC wreck.
-Audio transcribed below. It appears to show dialogue between a PCA Sergeant Major, an Executive Officer, and an MDF War Council member.
+Video log found while surveying an old Magmosian city,
+recovered from a red-and-orange camo LC wreck.
+Audio transcribed below. It appears to show dialogue between a PCA
+Sergeant Major, an Executive Officer, and an MDF War Council member.
 ----------------
 ```
 > *(Camera activates to a blurry visual down a destroyed street, with a red-and-orange camo HC pointing a plasma rifle downrange. A number of white PCA machines are also present doing likewise, and the sounds of combat are audible.)*
