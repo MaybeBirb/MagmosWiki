@@ -3,7 +3,7 @@
 ----------------
 Video log found while surveying the Magmosian industrial district, recovered from a
 camera on a red-and-orange camo LC wreck.
-Audio is transcribed below. Three speakers have been identified: A PCA
+Audio is transcribed below. Three speakers have been identified: A PCA Kerberos
 Sergeant Major, an Executive Officer, and a member of the MDF War Council.
 ----------------
 ```
