@@ -31,7 +31,7 @@ Sergeant Major, an Executive Officer, and a member of the MDF War Council.
 >
 > WC: `I came out here of my own volition, and for this very reason, Sergeant Major. I 'caught' you more than you caught me.`
 > 
-> EO: Mm. Major, stand down. I thought surrender was dishonorable for the Magmosians, what changed?
+> EO: Mm. Major Stone, stand down. I thought surrender was dishonorable for the Magmosians, what changed?
 > 
 > WC: `We've lost over three quarters of our people- MY people, in the last three years. What changed is that we don't want to be the last Magmosians to ever live.`
 > 
