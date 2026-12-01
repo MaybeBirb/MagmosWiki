@@ -1,13 +1,13 @@
 ## Close Call
 ```
 ----------------
-Video log found while surveying an old Magmosian city,
-recovered from a red-and-orange camo LC wreck.
-Audio transcribed below. It appears to show dialogue between a PCA
-Sergeant Major, an Executive Officer, and an MDF War Council member.
+Video log found while surveying an old Magmosian city, recovered from a
+camera on a red-and-orange camo LC wreck.
+Audio is transcribed below. Three speakers have been identified: A PCA
+Sergeant Major, an Executive Officer, and a member of the MDF War Council.
 ----------------
 ```
-> *(The video log opens to a blurry view down a destroyed street, with a red-and-orange camo HC pointing a plasma rifle downrange. A number of white and orange PCA machines are also present doing likewise, and the sounds of combat are audible, though distant.)*
+> *(The video log opens to a blurry view down a destroyed street. The LC with the camera seems to be pointing a bazooka downrange, with a red-and-orange camo HC to the side aiming a plasma rifle. A number of white and orange PCA machines are also present, and the sounds of combat are audible, though distant.)*
 > 
 > EO: --egative. We have no reason to maintain this channel.
 > 
@@ -87,10 +87,10 @@ Sergeant Major, an Executive Officer, and an MDF War Council member.
 >
 > SM: Nonono. Fuck that, this is a trap!
 >
-> EO: Sergeant Major, you're relieved of duty. Power down the helicopter—
+> EO: Sergeant Major, you are relieved of command. Power down the helicopter—
 > 
 > SM: Not happening! Negotiate from hell, you scaly bastard—
 > 
 > EO: MAJOR—
 > 
-> *(The rest of the footage is difficult to distinguish. The Heavy Combat Helicopter appears to open fire on the BELLIGERENT, along with several other white-painted machines shortly thereafter. The HC can briefly be seen firing on the helicopter alongside the other LC and the camera-holder, though the HC is shortly crushed against a wall by an Unmanned Machine B, which then proceeds to lunge at the camera. The footage then cuts off abruptly.)*
+> *(The rest of the footage is difficult to distinguish due to camera shakiness and intensity. The Heavy Combat Helicopter appears to abruptly open fire on the BELLIGERENT, the first salvo striking it before it can react. Several other white-painted machines follow suit. Amidst the ensuing firefight, the HC can briefly be seen firing on the helicopter alongside the other LC and the camera-holder, though the HC is shortly crushed against a wall by an Unmanned Machine B- which then proceeds to lunge at the camera with an open claw. The footage then cuts off abruptly.)*
