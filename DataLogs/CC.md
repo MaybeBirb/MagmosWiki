@@ -7,7 +7,7 @@ Audio transcribed below. It appears to show dialogue between a PCA
 Sergeant Major, an Executive Officer, and an MDF War Council member.
 ----------------
 ```
-> *(Camera activates to a blurry view down a destroyed street, with a red-and-orange camo HC mech pointing a plasma rifle downrange. A number of white and orange PCA machines are also present doing likewise, and the sounds of combat are audible, though distant.)*
+> *(Camera activates to a blurry view down a destroyed street, with a red-and-orange camo HC pointing a plasma rifle downrange. A number of white and orange PCA machines are also present doing likewise, and the sounds of combat are audible, though distant.)*
 > 
 > EO: --egative. We have no reason to trust you.
 > 
@@ -81,7 +81,7 @@ Sergeant Major, an Executive Officer, and an MDF War Council member.
 >
 > EO: I appreciate it. Fox, Aviary, proceed.
 >
-> *(The camera begins moving forward, along with a second red-and-orange LC. However, after a few moments, the camera stops, looking upward toward the HC helicopter)*
+> *(The camera begins moving forward, along with a second red-and-orange LC. However, after a few moments, the camera stops, looking upward toward the Heavy Combat helicopter)*
 >
 > SM: Nonono. Fuck that, this is a trap!
 >
