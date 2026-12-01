@@ -7,13 +7,13 @@ Audio transcribed below. It appears to show dialogue between a PCA
 Sergeant Major, an Executive Officer, and an MDF War Council member.
 ----------------
 ```
-> *(Camera activates to a blurry view down a destroyed street, with a red-and-orange camo HC pointing a plasma rifle downrange. A number of white and orange PCA machines are also present doing likewise, and the sounds of combat are audible, though distant.)*
+> *(The video log opens to a blurry view down a destroyed street, with a red-and-orange camo HC pointing a plasma rifle downrange. A number of white and orange PCA machines are also present doing likewise, and the sounds of combat are audible, though distant.)*
 > 
-> EO: --egative. We have no reason to trust you.
+> EO: --egative. We have no reason to maintain this channel.
 > 
 > WC: `Remind me of the last time any war council member ever reached out to the PCA.`
 > 
-> *(Silence from EO, before weapon fire ceases from the PCA)*
+> *(Silence from EO, before distant weapon fire ceases from the PCA)*
 > 
 > EO: ...Code 30, all units stand down. You've got a chance to talk to us, we'll hear you out.
 > 
@@ -23,15 +23,15 @@ Sergeant Major, an Executive Officer, and an MDF War Council member.
 >
 > SM: That's not the point.
 > 
-> EO: Then you can make your point later. We'll keep them posted, go ahead councilor.
+> EO: Then you can make that point later. We'll keep them posted, go ahead councilor.
 > 
-> WC: `I... came here to this battlefield to discuss some form of compromise.`
+> WC: `I... came here to discuss some form of compromise.`
 > 
 > SM: Ain't that convenient. Willing to talk when you're caught high and dry with your neck on the line.
 >
-> WC: `I came out here of my own volition for this very reason, Sergeant Major. I 'caught' you more than you caught me.`
+> WC: `I came out here of my own volition, and for this very reason, Sergeant Major. I 'caught' you more than you caught me.`
 > 
-> EO: Mm. Major, stand down. I thought surrender was dishonorable for the Magmosians. What changed?
+> EO: Mm. Major, stand down. I thought surrender was dishonorable for the Magmosians, what changed?
 > 
 > WC: `We've lost over three quarters of our people- MY people, in the last three years. What changed is that we don't want to be the last Magmosians to ever live.`
 > 
@@ -39,13 +39,13 @@ Sergeant Major, an Executive Officer, and an MDF War Council member.
 > 
 > EO: This might be our only chance for a compromise. What's your plan?
 > 
-> WC: `There are... at least some in the Council who know the war is already lost. Enough to have a voice. I want to know what the PCA would demand in return for peace.`
+> WC: `There are... at least some in the Council who know the war is already lost. Enough to have a voice and a say in things, so... I want to know what the PCA would demand in return for peace.`
 > 
 > SM: He's talking out of his ass, you lot wouldn't know peace if it kissed ya.
 >
 > EO: Major.
 >
-> WC: `You think I don't know what this looks like? I know what my people have done, I know how most of you feel. But hate us as you will, we at least deserve the chance to surrender- to survive.`
+> WC: `You think I don't know what this looks like? I know what my people have done, I know how most of you feel. But hate us as you will, we at least deserve the chance to surrender- to survive!`
 >
 > SM: Should've thought of that earlier, jagoff.
 >
@@ -53,9 +53,9 @@ Sergeant Major, an Executive Officer, and an MDF War Council member.
 >
 > *(There is radio silence from the Sergeant Major, though a few moments later, the Executive Officer speaks up again)*
 >
-> EO: Councilor, I want to believe you, but the last Magmosian we let in under a truce flag killed half a platoon.
+> EO: Councilor, I want to believe you, but the last Magmosian we let in under a flag of truce killed half a platoon.
 >
-> WC: `Then take me as a prisoner! Bind me if you have to, I don't care how you want it done. I want the Magmosians to live!`
+> WC: `Then take me as a prisoner! Bind me if you have to, I don't care what you need to do. I want the Magmosians to live!`
 >
 > EO: Easy, councilor. We can arrange something, but you need to understand that we have to be careful.
 >
@@ -65,15 +65,15 @@ Sergeant Major, an Executive Officer, and an MDF War Council member.
 > 
 > *(A few seconds of silence pass. The camera turns toward the HC, a flash of a Heavy Combat Helicopter aiming down the road being visible in the sky for a moment, before the angle returns to normal)*
 > 
-> EO: ...It's a chance we'll have to take. Can we see you then, councilor? We can get you to someone qualified to talk about peace terms.
+> EO: ...It's a chance we'll have to take. Can we see you, councilor? We can get you to someone qualified to talk about peace terms.
 > 
-> *(A gilded MDF-RE18: BELLIGERENT steps out from behind a building, weapons down. A second machine nearly steps out as though to pull it back into cover, though is motioned back. At the same time, the helicopter edges forward into frame again, aiming but not firing)*
+> *(After a few more seconds, a gold-hemmed MDF-RE18: BELLIGERENT steps out from behind a building, weapons lowered. A second machine nearly steps out as though to pull it back into cover, though is motioned back. At the same time, the combat helicopter edges forward into frame again, aiming but not firing)*
 > 
 > WC: `...Thank you, officer. I'm sorry, I... I am quite tired of my attempts falling on deaf ears.`
 > 
-> SM: ᴰᵃᵐⁿ ᵍᵒᵒᵈ ᶠᶦʳᶦⁿᵍ ᵃⁿᵍˡᵉ, ʸ'ᵏⁿᵒʷ... 
+> SM: ᴰᵃᵐⁿ ᵍᵒᵒᵈ ᶠᶦʳᶦⁿᵍ ᵃⁿᵍˡᵉ, ʸ'ᵏⁿᵒʷ...
 > 
-> EO: Councilor, you can surrender here. We can take you in to safety.
+> EO: Of course, councilor. If you surrender here, we can take you in to safety.
 >
 > *(The BELLIGERENT appears to throw a rifle and shield aside)*
 >
@@ -81,7 +81,9 @@ Sergeant Major, an Executive Officer, and an MDF War Council member.
 >
 > EO: I appreciate it. Fox, Aviary, proceed.
 >
-> *(The camera begins moving forward, along with a second red-and-orange LC. However, after a few moments, the camera stops, looking upward toward the Heavy Combat helicopter)*
+> SM: ᴵ ᶜᵃⁿ'ᵗ ᵇᵉˡᶦᵉᵛᵉ ᵗʰᶦˢ.
+>
+> *(The camera begins moving forward, along with a second red-and-orange LC that boosts into frame. However, after a few moments, the camera stops, looking upward toward the now-moving Heavy Combat Helicopter)*
 >
 > SM: Nonono. Fuck that, this is a trap!
 >
