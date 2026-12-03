@@ -91,6 +91,6 @@ Sergeant Major, an Executive Officer, and a member of the MDF War Council.
 > 
 > SM: Not happening! Negotiate from hell, you scaly bastard—
 > 
-> EO: MAJOR—
+> EO: STONE—
 > 
 > *(The rest of the footage is difficult to distinguish due to camera shakiness and intensity. The Heavy Combat Helicopter appears to abruptly open fire on the BELLIGERENT, the first salvo striking it before it can react. Several other white-painted machines follow suit. Amidst the ensuing firefight, the HC can briefly be seen firing on the helicopter alongside the other LC and the camera-holder, though the HC is shortly crushed against a wall by an Unmanned Machine B- which then proceeds to lunge at the camera with an open claw. The footage then cuts off abruptly.)*
