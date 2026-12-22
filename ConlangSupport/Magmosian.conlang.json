@@ -539,7 +539,7 @@
           "fuckable"
         ],
         "pos": "adj",
-        "notes": "Extremely informal. As Magmosians seldom use physical compliments, this is usually only used intimately.",
+        "notes": "Extremely informal. As Magmosians seldom use physical compliments, this is usually only used intimately.\n\nThe former use of this word is much more benign than the latter, which sometimes leads to tonal confusion.",
         "tags": [],
         "irregular": {},
         "pronunciation": ""
@@ -566,7 +566,7 @@
           "a"
         ],
         "pos": "det",
-        "notes": "",
+        "notes": "Broadly means a number of things",
         "tags": [],
         "irregular": {},
         "pronunciation": "",
@@ -644,7 +644,9 @@
         "id": "7db82d4867c5",
         "word": "kraelov",
         "glosses": [
-          "competent"
+          "competent",
+          "skilled",
+          "talented"
         ],
         "pos": "adj",
         "notes": "",
@@ -705,8 +707,7 @@
         "id": "cf8885b87341",
         "word": "kos",
         "glosses": [
-          "back",
-          "ass"
+          "back"
         ],
         "pos": "noun",
         "notes": "The part of the body. \"Magmosians have spiks on their backs\".\n\nNote: Translation as \"ass\" is incorrect, but it is the closest equivalent.",
@@ -755,7 +756,8 @@
         "id": "1a5616bfb7b9",
         "word": "maklez",
         "glosses": [
-          "claw"
+          "claw",
+          "talon"
         ],
         "pos": "noun",
         "notes": "",
@@ -767,10 +769,13 @@
         "id": "47251d7d0005",
         "word": "kirra",
         "glosses": [
-          "smoke"
+          "smoke",
+          "smog",
+          "fog",
+          "steam"
         ],
         "pos": "noun",
-        "notes": "",
+        "notes": "Technically only \"Smoke\", but other words like it need somewhere to go.",
         "tags": [],
         "irregular": {},
         "pronunciation": ""
@@ -989,7 +994,7 @@
           "much"
         ],
         "pos": "noun",
-        "notes": "",
+        "notes": "As in \"Not much.\"",
         "tags": [],
         "irregular": {},
         "pronunciation": "",
@@ -1003,7 +1008,8 @@
         "word": "terkov",
         "glosses": [
           "all",
-          "every"
+          "every",
+          "each"
         ],
         "pos": "adj",
         "notes": "",
@@ -1344,18 +1350,6 @@
         "pronunciation": ""
       },
       {
-        "id": "626a9bc57914",
-        "word": "tarktus",
-        "glosses": [
-          "anyone"
-        ],
-        "pos": "pron",
-        "notes": "",
-        "tags": [],
-        "irregular": {},
-        "pronunciation": ""
-      },
-      {
         "id": "9064bf515a90",
         "word": "terktus",
         "glosses": [
@@ -1409,7 +1403,8 @@
         "id": "de18b2d4262b",
         "word": "tesha",
         "glosses": [
-          "free"
+          "free",
+          "liberated"
         ],
         "pos": "adj",
         "notes": "",
@@ -1470,7 +1465,8 @@
         "id": "80bfd2d085ec",
         "word": "tirrva",
         "glosses": [
-          "accountable"
+          "accountable",
+          "responsible"
         ],
         "pos": "adj",
         "notes": "Rough translation. Coincidentally pronounced identically to tirrva (meet)",
@@ -1482,7 +1478,8 @@
         "id": "9561574261a7",
         "word": "vekto",
         "glosses": [
-          "close"
+          "close",
+          "near"
         ],
         "pos": "adj",
         "notes": "As in distance, opposite of vakto (far)",
@@ -1494,7 +1491,8 @@
         "id": "4c8cf4807f29",
         "word": "vakto",
         "glosses": [
-          "far"
+          "far",
+          "distant"
         ],
         "pos": "adj",
         "notes": "",
@@ -1511,7 +1509,8 @@
         "glosses": [
           "base",
           "fortress",
-          "outpost"
+          "outpost",
+          "watchpoint"
         ],
         "pos": "noun",
         "notes": "",
@@ -1561,7 +1560,8 @@
         "id": "d3058204af99",
         "word": "torasanek",
         "glosses": [
-          "idea"
+          "idea",
+          "clue"
         ],
         "pos": "noun",
         "notes": "",
@@ -1660,7 +1660,8 @@
         "id": "ef2008dfdc79",
         "word": "tayva",
         "glosses": [
-          "different"
+          "different",
+          "separate"
         ],
         "pos": "adj",
         "notes": "",
@@ -1708,6 +1709,8 @@
         "id": "258ce22ed89a",
         "word": "krentor",
         "glosses": [
+          "forget yourself",
+          "forget myself",
           "forget oneself"
         ],
         "pos": "verb",
@@ -1721,7 +1724,8 @@
         "word": "hekrrav",
         "glosses": [
           "dismember",
-          "tear apart"
+          "tear apart",
+          "rip apart"
         ],
         "pos": "verb",
         "notes": "",
@@ -1751,7 +1755,9 @@
         "pos": "adj",
         "notes": "",
         "tags": [],
-        "irregular": {},
+        "irregular": {
+          "silent": "va-hirakk"
+        },
         "pronunciation": ""
       },
       {
@@ -1770,7 +1776,8 @@
         "id": "441f1745dd6f",
         "word": "tevvk",
         "glosses": [
-          "mean"
+          "mean",
+          "intend"
         ],
         "pos": "verb",
         "notes": "As in \"What do you mean?\"",
@@ -1806,10 +1813,11 @@
         "id": "e21f3b2c936c",
         "word": "razzak",
         "glosses": [
-          "war"
+          "war",
+          "battle"
         ],
         "pos": "noun",
-        "notes": "A prolonged conflict",
+        "notes": "A prolonged conflict. \"Battle\" is a little short for what it technically means, but works.",
         "tags": [],
         "irregular": {},
         "pronunciation": ""
@@ -1830,7 +1838,9 @@
         "id": "4d0b5766cbaa",
         "word": "vazakra",
         "glosses": [
-          "surrender"
+          "surrender",
+          "give up",
+          "giving up"
         ],
         "pos": "verb",
         "notes": "",
@@ -1845,7 +1855,8 @@
         "id": "5e8d5e53d2e1",
         "word": "vakatier",
         "glosses": [
-          "surprise"
+          "surprise",
+          "shock"
         ],
         "pos": "noun",
         "notes": "",
@@ -1875,10 +1886,11 @@
         "id": "17b40db58617",
         "word": "vrathett",
         "glosses": [
-          "torture"
+          "torture",
+          "interrogate"
         ],
         "pos": "noun",
-        "notes": "",
+        "notes": "Historically, torture and interrogation have been closely linked enough to not warrant different words, apparently.",
         "tags": [],
         "irregular": {},
         "pronunciation": "",
@@ -1890,8 +1902,7 @@
         "id": "1ba8975fd667",
         "word": "pettek",
         "glosses": [
-          "feed",
-          "fed"
+          "feed"
         ],
         "pos": "verb",
         "notes": "",
@@ -1980,7 +1991,7 @@
         "id": "dc1bf98e99c1",
         "word": "venner",
         "glosses": [
-          "speak"
+          "speaks"
         ],
         "pos": "verb",
         "notes": "As in \"His silence speaks volumes\"",
@@ -2032,7 +2043,8 @@
         "id": "d9fb6283f7e0",
         "word": "salven",
         "glosses": [
-          "change"
+          "change",
+          "alter"
         ],
         "pos": "verb",
         "notes": "",
@@ -2047,10 +2059,11 @@
         "id": "b1bdf02c5e78",
         "word": "fret",
         "glosses": [
-          "come"
+          "come",
+          "approach"
         ],
         "pos": "verb",
-        "notes": "",
+        "notes": "Don't you say it. I'm not writing a word for that. That's an Englishism. Shut.",
         "tags": [],
         "irregular": {},
         "pronunciation": ""
@@ -2059,7 +2072,8 @@
         "id": "fc6e3365c474",
         "word": "vellekk",
         "glosses": [
-          "discuss"
+          "discuss",
+          "talk about"
         ],
         "pos": "verb",
         "notes": "",
@@ -2071,7 +2085,8 @@
         "id": "48a32cdf1c2e",
         "word": "veraath",
         "glosses": [
-          "brother"
+          "brother",
+          "bro"
         ],
         "pos": "noun",
         "notes": "",
@@ -2095,7 +2110,10 @@
         "id": "ea8beec4d3fc",
         "word": "torvel",
         "glosses": [
-          "tired"
+          "tired",
+          "sleepy",
+          "eepy",
+          "exhausted"
         ],
         "pos": "adj",
         "notes": "",
@@ -2172,7 +2190,12 @@
         "id": "42d520d280a6",
         "word": "treava",
         "glosses": [
-          "wait"
+          "wait",
+          "pause",
+          "stop",
+          "halt",
+          "hold on",
+          "hang on"
         ],
         "pos": "verb",
         "notes": "",
@@ -2197,7 +2220,9 @@
         "id": "d7934ae33965",
         "word": "terra",
         "glosses": [
-          "head"
+          "head",
+          "cranium",
+          "skull"
         ],
         "pos": "noun",
         "notes": "",
@@ -2209,7 +2234,9 @@
         "id": "eae5aab27abb",
         "word": "aav",
         "glosses": [
-          "eye"
+          "eye",
+          "eyeball",
+          "pupil"
         ],
         "pos": "noun",
         "notes": "",
@@ -2234,7 +2261,13 @@
         "word": "soleir",
         "glosses": [
           "offense",
-          "disrespect"
+          "offend",
+          "disrespect",
+          "ragebait",
+          "provocation",
+          "provoke",
+          "harass",
+          "harassment"
         ],
         "pos": "noun",
         "notes": "",
@@ -2261,7 +2294,8 @@
         "id": "d6771e22d703",
         "word": "verr",
         "glosses": [
-          "dumb"
+          "dumb",
+          "stupid"
         ],
         "pos": "adj",
         "notes": "Displaying a lack of intelligence. Insult/expletive, offensiveness 2 of 16 (16 is worst)",
@@ -2273,7 +2307,7 @@
         "id": "4cbfc85f6b98",
         "word": "valvesk",
         "glosses": [
-          "overly cautious person"
+          "overly cautious one"
         ],
         "pos": "noun",
         "notes": "Derogatory term for someone overly cautious, considered a detriment to group efforts. Insult/expletive, offensiveness 3 of 16 (16 is worst)",
@@ -2299,7 +2333,8 @@
         "word": "thrakk",
         "glosses": [
           "idiot",
-          "dumbass"
+          "dumbass",
+          "fool"
         ],
         "pos": "noun",
         "notes": "Someone who is worse than useless. Insult/expletive, offensiveness 5 of 16 (16 is worst)",
@@ -2311,12 +2346,15 @@
         "id": "b71058462a01",
         "word": "sosok",
         "glosses": [
+          "bitch",
           "traitor",
-          "bitch"
+          "turncoat"
         ],
         "pos": "noun",
         "notes": "Non-slur. Insult/expletive, offensiveness 6 of 16 (16 is worst)",
-        "tags": [],
+        "tags": [
+          "Expletive"
+        ],
         "irregular": {},
         "pronunciation": ""
       },
@@ -2328,7 +2366,9 @@
         ],
         "pos": "verb",
         "notes": "General expletive, used in the same contexts as \"fuck\". Insult/expletive, offensiveness 7 of 16 (16 is worst)",
-        "tags": [],
+        "tags": [
+          "Expletive"
+        ],
         "irregular": {},
         "pronunciation": "",
         "also_pos": [
@@ -2341,11 +2381,14 @@
         "word": "levak",
         "glosses": [
           "shit",
+          "damn",
           "damn it"
         ],
         "pos": "noun",
         "notes": "General expletive, used in the same contexts as \"shit\", can also be a \"damn it\". Insult/expletive, offensiveness 8 of 16 (16 is worst)",
-        "tags": [],
+        "tags": [
+          "Expletive"
+        ],
         "irregular": {},
         "pronunciation": "",
         "also_pos": [
@@ -2356,13 +2399,15 @@
         "id": "a098f1a6869b",
         "word": "nokvek",
         "glosses": [
+          "fuck off",
           "get lost",
-          "leave my sight",
-          "fuck off"
+          "leave my sight"
         ],
         "pos": "verb",
         "notes": "Derisive expletive, sometimes used about problems. Insult/expletive, offensiveness 9 of 16 (16 is worst)",
-        "tags": [],
+        "tags": [
+          "Expletive"
+        ],
         "irregular": {},
         "pronunciation": "",
         "also_pos": [
@@ -2373,11 +2418,18 @@
         "id": "c9e40ab4c764",
         "word": "jevek",
         "glosses": [
-          "suck"
+          "suck",
+          "stink",
+          "that sucks",
+          "that stinks",
+          "this sucks",
+          "this stinks"
         ],
         "pos": "verb",
         "notes": "Expletive meaning \"sucks\", or \"this sucks\" on its own. Insult/expletive, offensiveness 10 of 16 (16 is worst)",
-        "tags": [],
+        "tags": [
+          "Expletive"
+        ],
         "irregular": {},
         "pronunciation": ""
       },
@@ -2386,11 +2438,14 @@
         "word": "vakdran",
         "glosses": [
           "failure",
-          "bastard"
+          "bastard",
+          "lobotomite"
         ],
         "pos": "noun",
         "notes": "Expletive. Someone who fails to complete a task or follow through. Insult/expletive, offensiveness 11 of 16 (16 is worst)",
-        "tags": [],
+        "tags": [
+          "Expletive"
+        ],
         "irregular": {},
         "pronunciation": ""
       },
@@ -2401,11 +2456,14 @@
           "cheater",
           "dishonorable individual",
           "motherfucker",
-          "mf"
+          "mf",
+          "shithead"
         ],
         "pos": "noun",
         "notes": "Expletive. Particularly one who cheats in combat. Insult/expletive, offensiveness 12 of 16 (16 is worst)",
-        "tags": [],
+        "tags": [
+          "Expletive"
+        ],
         "irregular": {},
         "pronunciation": ""
       },
@@ -2418,7 +2476,9 @@
         ],
         "pos": "noun",
         "notes": "Expletive. Insult for a weak or feeble individual (literally \"limp weapon\"). Insult/expletive, offensiveness 13 of 16 (16 is worst)",
-        "tags": [],
+        "tags": [
+          "Expletive"
+        ],
         "irregular": {},
         "pronunciation": ""
       },
@@ -2431,7 +2491,9 @@
         ],
         "pos": "adj",
         "notes": "Expletive. A curse implying someone is \"as useless as a broken blade\". Insult/expletive, offensiveness 14 of 16 (16 is worst)",
-        "tags": [],
+        "tags": [
+          "Expletive"
+        ],
         "irregular": {},
         "pronunciation": ""
       },
@@ -2442,8 +2504,11 @@
           "traitor"
         ],
         "pos": "noun",
-        "notes": "Expletive. A deeply cutting slur for a traitor or someone who betrays trust. Insult/expletive, offensiveness 15 of 16 (16 is worst)",
-        "tags": [],
+        "notes": "Slur. A deeply cutting slur for a traitor or someone who betrays trust. Insult/expletive, offensiveness 15 of 16 (16 is worst)",
+        "tags": [
+          "Expletive",
+          "Slur"
+        ],
         "irregular": {},
         "pronunciation": ""
       },
@@ -2455,8 +2520,11 @@
           "deserter"
         ],
         "pos": "noun",
-        "notes": "Expletive. A slur for someone who abandons comrades or flees from battle. Insult/expletive, offensiveness 16 of 16 (16 is worst)",
-        "tags": [],
+        "notes": "Slur. A slur for someone who abandons comrades or flees from battle. Insult/expletive, offensiveness 16 of 16 (16 is worst)",
+        "tags": [
+          "Expletive",
+          "Slur"
+        ],
         "irregular": {},
         "pronunciation": ""
       },
@@ -2480,7 +2548,7 @@
           "would"
         ],
         "pos": "verb",
-        "notes": "From ket (will)",
+        "notes": "From ket (will). Using this as a standalone \"Would\" is an Englishism.",
         "tags": [],
         "irregular": {},
         "pronunciation": ""
@@ -2519,7 +2587,8 @@
         "id": "795e8abc579b",
         "word": "kai-kov",
         "glosses": [
-          "with"
+          "with",
+          "having"
         ],
         "pos": "adp",
         "notes": "From kai (have) + -kov",
@@ -2580,7 +2649,9 @@
         "word": "ten",
         "glosses": [
           "however",
-          "but"
+          "but",
+          "that said",
+          "that being said"
         ],
         "pos": "conj",
         "notes": "",
@@ -2650,7 +2721,8 @@
           "is",
           "was",
           "are",
-          "am"
+          "am",
+          "were"
         ],
         "pos": "verb",
         "notes": "",
@@ -2674,7 +2746,8 @@
         "id": "32d32725ab8b",
         "word": "vet",
         "glosses": [
-          "get"
+          "get",
+          "receive"
         ],
         "pos": "verb",
         "notes": "",
@@ -2845,7 +2918,8 @@
         "id": "f33ba3e664c3",
         "word": "teov",
         "glosses": [
-          "full"
+          "full",
+          "complete"
         ],
         "pos": "adj",
         "notes": "",
@@ -2857,7 +2931,8 @@
         "id": "9455d7e3be51",
         "word": "vekrath",
         "glosses": [
-          "this"
+          "this",
+          "these"
         ],
         "pos": "det",
         "notes": "",
@@ -2922,7 +2997,9 @@
         "glosses": [
           "yes",
           "indeed",
-          "agree"
+          "agreed",
+          "agree",
+          "affirmative"
         ],
         "pos": "intj",
         "notes": "",
@@ -2951,7 +3028,9 @@
         "word": "vekra",
         "glosses": [
           "I",
-          "me"
+          "me",
+          "my",
+          "mine"
         ],
         "pos": "pron",
         "notes": "",
@@ -2964,7 +3043,9 @@
         "word": "vvekra",
         "glosses": [
           "we",
-          "us"
+          "us",
+          "our",
+          "ours"
         ],
         "pos": "pron",
         "notes": "From vekra (I/me)",
@@ -2976,7 +3057,9 @@
         "id": "8f77d895c27d",
         "word": "vokru",
         "glosses": [
-          "you"
+          "you",
+          "your",
+          "yours"
         ],
         "pos": "pron",
         "notes": "",
@@ -2990,7 +3073,8 @@
         "glosses": [
           "they",
           "them",
-          "their"
+          "their",
+          "theirs"
         ],
         "pos": "pron",
         "notes": "",
@@ -3019,7 +3103,8 @@
         "word": "venras",
         "glosses": [
           "who",
-          "what"
+          "what",
+          "whose"
         ],
         "pos": "pron",
         "notes": "",
@@ -3045,7 +3130,10 @@
         "id": "50b54fd71f67",
         "word": "kralvek",
         "glosses": [
-          "nice"
+          "nice",
+          "cool",
+          "polite",
+          "kind"
         ],
         "pos": "adj",
         "notes": "",
@@ -3058,7 +3146,8 @@
         "word": "threl",
         "glosses": [
           "help",
-          "assist"
+          "assist",
+          "aid"
         ],
         "pos": "verb",
         "notes": "",
@@ -3073,7 +3162,9 @@
         "id": "a032e9c4dcaa",
         "word": "vakthrall",
         "glosses": [
-          "rude"
+          "rude",
+          "impolite",
+          "brash"
         ],
         "pos": "adj",
         "notes": "",
@@ -3112,7 +3203,8 @@
         "id": "f6f7d08dfc61",
         "word": "veika",
         "glosses": [
-          "less"
+          "less",
+          "fewer"
         ],
         "pos": "adj",
         "notes": "",
@@ -3194,7 +3286,8 @@
         "id": "1f34bb1751ce",
         "word": "kros",
         "glosses": [
-          "allow"
+          "allow",
+          "authorize"
         ],
         "pos": "verb",
         "notes": "",
@@ -3206,7 +3299,8 @@
         "id": "92ad97c2e9ed",
         "word": "vash",
         "glosses": [
-          "true"
+          "true",
+          "accurate"
         ],
         "pos": "adj",
         "notes": "",
@@ -3218,7 +3312,8 @@
         "id": "dfd6799fd61e",
         "word": "tash",
         "glosses": [
-          "well"
+          "well",
+          "fine"
         ],
         "pos": "adv",
         "notes": "As in \"I'm doing well\"",
@@ -3257,7 +3352,9 @@
         "id": "7ac60b1039ea",
         "word": "komtev",
         "glosses": [
-          "other"
+          "other",
+          "alternate",
+          "alternative"
         ],
         "pos": "adj",
         "notes": "As in \"What about the other one?\"",
@@ -3270,7 +3367,9 @@
         "word": "tieress",
         "glosses": [
           "normal",
-          "common"
+          "common",
+          "usual",
+          "average"
         ],
         "pos": "adj",
         "notes": "",
@@ -3282,7 +3381,10 @@
         "id": "ae565b2ff805",
         "word": "mordekai",
         "glosses": [
-          "weird"
+          "weird",
+          "strange",
+          "peculiar",
+          "odd"
         ],
         "pos": "adj",
         "notes": "",
@@ -3306,7 +3408,8 @@
         "id": "de8cd9bfdc3d",
         "word": "karkar",
         "glosses": [
-          "because"
+          "because",
+          "since"
         ],
         "pos": "conj",
         "notes": "",
@@ -3344,7 +3447,8 @@
         "id": "2efaeb6ef880",
         "word": "havok",
         "glosses": [
-          "very"
+          "very",
+          "quite"
         ],
         "pos": "adv",
         "notes": "",
@@ -3357,7 +3461,10 @@
         "word": "vetokaa",
         "glosses": [
           "for example",
-          "such as"
+          "such as",
+          "for instance",
+          "eg",
+          "ex"
         ],
         "pos": "adv",
         "notes": "",
@@ -3369,7 +3476,8 @@
         "id": "09932ec1eec5",
         "word": "kerrevan",
         "glosses": [
-          "almost"
+          "almost",
+          "nearly"
         ],
         "pos": "adv",
         "notes": "",
@@ -3412,7 +3520,8 @@
         "id": "67dc298c757f",
         "word": "venerath",
         "glosses": [
-          "especially"
+          "especially",
+          "particularly"
         ],
         "pos": "adv",
         "notes": "",
@@ -3424,7 +3533,8 @@
         "id": "ce4cab921039",
         "word": "evthral",
         "glosses": [
-          "despite"
+          "despite",
+          "in spite of"
         ],
         "pos": "adp",
         "notes": "",
@@ -3436,7 +3546,8 @@
         "id": "0742fe8b3e6d",
         "word": "nekta",
         "glosses": [
-          "some"
+          "some",
+          "a few"
         ],
         "pos": "det",
         "notes": "",
@@ -3468,7 +3579,8 @@
         "id": "0bba894909b9",
         "word": "tokra",
         "glosses": [
-          "apparently"
+          "apparently",
+          "seemingly"
         ],
         "pos": "adv",
         "notes": "",
@@ -3520,7 +3632,8 @@
         "id": "3c298f7f1046",
         "word": "kardra",
         "glosses": [
-          "planet"
+          "planet",
+          "world"
         ],
         "pos": "noun",
         "notes": "",
@@ -3534,7 +3647,8 @@
         "glosses": [
           "craft",
           "machine",
-          "ship"
+          "ship",
+          "mech"
         ],
         "pos": "noun",
         "notes": "",
@@ -3546,7 +3660,8 @@
         "id": "d6716841fcfe",
         "word": "thralvek",
         "glosses": [
-          "unit"
+          "unit",
+          "subject"
         ],
         "pos": "noun",
         "notes": "",
@@ -3571,7 +3686,9 @@
         "id": "6b4a6e3d5eee",
         "word": "thravok",
         "glosses": [
-          "warrior"
+          "warrior",
+          "fighter",
+          "soldier"
         ],
         "pos": "noun",
         "notes": "",
@@ -3586,7 +3703,7 @@
           "sir"
         ],
         "pos": "noun",
-        "notes": "\"High-ranking officer\", generally respectful. Used as mockery to low-ranking grunts",
+        "notes": "\"High-ranking officer\". Formally, you should refer to officers as \"Valket (Name)\", as culturally then addressing someone by title alone is disrespectful.",
         "tags": [],
         "irregular": {},
         "pronunciation": ""
@@ -3595,10 +3712,12 @@
         "id": "d1fa611f0c1b",
         "word": "kralket",
         "glosses": [
-          "leader"
+          "leader",
+          "commander",
+          "general"
         ],
         "pos": "noun",
-        "notes": "Synonym of voyelt",
+        "notes": "Synonym of voyelt, slightly higher-up connotations",
         "tags": [],
         "irregular": {},
         "pronunciation": ""
@@ -3607,7 +3726,10 @@
         "id": "dd9544964453",
         "word": "voyelt",
         "glosses": [
-          "leader"
+          "leader",
+          "captain",
+          "lieutenant",
+          "sergeant"
         ],
         "pos": "noun",
         "notes": "Synonym of kralket",
@@ -3635,7 +3757,9 @@
         "word": "vaen",
         "glosses": [
           "honest",
-          "fair"
+          "fair",
+          "just",
+          "genuine"
         ],
         "pos": "adj",
         "notes": "",
@@ -3674,7 +3798,8 @@
         "id": "bbae0ef88765",
         "word": "vill",
         "glosses": [
-          "precise"
+          "precise",
+          "exact"
         ],
         "pos": "adj",
         "notes": "",
@@ -3710,7 +3835,8 @@
         "id": "f5af8e773aab",
         "word": "ciaran",
         "glosses": [
-          "before"
+          "before",
+          "prior to"
         ],
         "pos": "adp",
         "notes": "",
@@ -3737,7 +3863,9 @@
         "id": "e63e989b0eb8",
         "word": "terriak",
         "glosses": [
-          "eventually"
+          "eventually",
+          "at some point",
+          "at one point"
         ],
         "pos": "adv",
         "notes": "",
@@ -3750,7 +3878,9 @@
         "word": "kethaer",
         "glosses": [
           "small",
-          "tiny"
+          "tiny",
+          "miniscule",
+          "teeny"
         ],
         "pos": "adj",
         "notes": "",
@@ -3778,7 +3908,8 @@
         "id": "769870c04058",
         "word": "kakron",
         "glosses": [
-          "amount"
+          "amount",
+          "quantity"
         ],
         "pos": "noun",
         "notes": "",
@@ -3790,7 +3921,12 @@
         "id": "3533deae1592",
         "word": "vrekan",
         "glosses": [
-          "problem"
+          "problem",
+          "concern",
+          "trouble",
+          "issue",
+          "bug",
+          "error"
         ],
         "pos": "noun",
         "notes": "",
@@ -3802,7 +3938,8 @@
         "id": "88a6b8b4cd51",
         "word": "arvek",
         "glosses": [
-          "each other"
+          "each other",
+          "one another"
         ],
         "pos": "pron",
         "notes": "",
@@ -3814,7 +3951,10 @@
         "id": "8f6a36129430",
         "word": "vekrethal",
         "glosses": [
-          "seem to be"
+          "seem to be",
+          "seems to be",
+          "seem like",
+          "seems like"
         ],
         "pos": "verb",
         "notes": "",
@@ -3826,7 +3966,8 @@
         "id": "75592a5ec411",
         "word": "ferma",
         "glosses": [
-          "body"
+          "body",
+          "torso"
         ],
         "pos": "noun",
         "notes": "",
@@ -3838,7 +3979,9 @@
         "id": "9cb94c7a7bbe",
         "word": "thrass",
         "glosses": [
-          "kill"
+          "kill",
+          "murder",
+          "slaughter"
         ],
         "pos": "verb",
         "notes": "",
@@ -3850,7 +3993,8 @@
         "id": "89aad1f4c8fc",
         "word": "thraa",
         "glosses": [
-          "attack"
+          "attack",
+          "assault"
         ],
         "pos": "verb",
         "notes": "",
@@ -3880,7 +4024,8 @@
         "id": "01dfc670ea08",
         "word": "krath",
         "glosses": [
-          "distance"
+          "distance",
+          "length"
         ],
         "pos": "noun",
         "notes": "",
@@ -3893,7 +4038,8 @@
         "word": "drath",
         "glosses": [
           "line",
-          "lineage"
+          "lineage",
+          "bloodline"
         ],
         "pos": "noun",
         "notes": "",
@@ -3907,12 +4053,17 @@
         "glosses": [
           "brethren",
           "comrades",
-          "friends"
+          "friends",
+          "comrade",
+          "friend"
         ],
         "pos": "noun",
         "notes": "",
         "tags": [],
-        "irregular": {},
+        "irregular": {
+          "pl": "vekraath",
+          "sg": "ka-vekraath"
+        },
         "pronunciation": ""
       },
       {
@@ -3943,7 +4094,9 @@
         "id": "fb4ec4dcf399",
         "word": "rian",
         "glosses": [
-          "shoot"
+          "shoot",
+          "launch",
+          "fire"
         ],
         "pos": "verb",
         "notes": "",
@@ -3956,7 +4109,8 @@
         "word": "tavak",
         "glosses": [
           "assess",
-          "identify"
+          "identify",
+          "analyze"
         ],
         "pos": "verb",
         "notes": "",
@@ -3969,7 +4123,8 @@
         "word": "eyvek",
         "glosses": [
           "area",
-          "location"
+          "location",
+          "spot"
         ],
         "pos": "noun",
         "notes": "",
@@ -4008,6 +4163,7 @@
         "id": "425fcdefb6d6",
         "word": "veiliev",
         "glosses": [
+          "degrees",
           "temperature"
         ],
         "pos": "noun",
@@ -4020,7 +4176,10 @@
         "id": "68bb59daf2f8",
         "word": "kovarek",
         "glosses": [
-          "unit"
+          "military unit",
+          "battalion",
+          "division",
+          "squad"
         ],
         "pos": "noun",
         "notes": "",
@@ -4058,7 +4217,9 @@
         "word": "velekov",
         "glosses": [
           "job",
-          "task"
+          "task",
+          "duty",
+          "assignment"
         ],
         "pos": "noun",
         "notes": "",
@@ -4116,7 +4277,12 @@
         "id": "505529a63ad1",
         "word": "vespak",
         "glosses": [
-          "angry"
+          "angry",
+          "furious",
+          "frustrated",
+          "enraged",
+          "irate",
+          "annoyed"
         ],
         "pos": "adj",
         "notes": "",
@@ -4130,7 +4296,6 @@
         "glosses": [
           "hello",
           "hi",
-          "greetings",
           "good day"
         ],
         "pos": "intj",
@@ -4144,7 +4309,8 @@
         "word": "narkav",
         "glosses": [
           "goodbye",
-          "bye"
+          "bye",
+          "ciao"
         ],
         "pos": "adv",
         "notes": "Farewell",
@@ -4169,7 +4335,8 @@
         "word": "krass",
         "glosses": [
           "important",
-          "priority"
+          "priority",
+          "relevant"
         ],
         "pos": "adj",
         "notes": "",
@@ -4196,10 +4363,11 @@
         "id": "a7636988077f",
         "word": "vekralis",
         "glosses": [
-          "beautiful"
+          "beautiful",
+          "gorgeous"
         ],
         "pos": "adj",
-        "notes": "Scenery/objects only",
+        "notes": "Scenery/objects only. Calling a Magmosian this is insulting.",
         "tags": [],
         "irregular": {},
         "pronunciation": ""
@@ -4208,7 +4376,10 @@
         "id": "5e53b61bb248",
         "word": "falek",
         "glosses": [
-          "good"
+          "good",
+          "great",
+          "wonderful",
+          "excellent"
         ],
         "pos": "adj",
         "notes": "",
@@ -4221,7 +4392,10 @@
         "word": "forlak",
         "glosses": [
           "fine",
-          "alright"
+          "alright",
+          "ok",
+          "okay",
+          "decent"
         ],
         "pos": "adj",
         "notes": "",
@@ -4245,13 +4419,17 @@
         "id": "8edac245b90e",
         "word": "kevak",
         "glosses": [
+          "thank you",
           "thanks"
         ],
         "pos": "noun",
         "notes": "",
         "tags": [],
         "irregular": {},
-        "pronunciation": ""
+        "pronunciation": "",
+        "also_pos": [
+          "intj"
+        ]
       },
       {
         "id": "0100e26c2292",
@@ -4286,7 +4464,8 @@
         "id": "0389c2a2f71e",
         "word": "vieken",
         "glosses": [
-          "cute"
+          "cute",
+          "adorable"
         ],
         "pos": "adj",
         "notes": "",
@@ -4325,14 +4504,11 @@
           "worry",
           "concern"
         ],
-        "pos": "noun",
+        "pos": "verb",
         "notes": "",
         "tags": [],
         "irregular": {},
-        "pronunciation": "",
-        "also_pos": [
-          "verb"
-        ]
+        "pronunciation": ""
       },
       {
         "id": "0b9414fb7987",
@@ -4389,7 +4565,8 @@
         "word": "erkeven",
         "glosses": [
           "strong",
-          "strength"
+          "strength",
+          "power"
         ],
         "pos": "adj",
         "notes": "",
@@ -4467,22 +4644,12 @@
         "id": "35762029cc1a",
         "word": "vashar",
         "glosses": [
-          "see"
-        ],
-        "pos": "verb",
-        "notes": "Unrelated to vashar (must), coincidentally identical",
-        "tags": [],
-        "irregular": {},
-        "pronunciation": ""
-      },
-      {
-        "id": "545b7be31e2d",
-        "word": "vashar",
-        "glosses": [
+          "see",
+          "observe",
           "must"
         ],
         "pos": "verb",
-        "notes": "Unrelated to vashar (see), coincidentally identical",
+        "notes": "Homophones",
         "tags": [],
         "irregular": {},
         "pronunciation": ""
@@ -4492,7 +4659,9 @@
         "word": "kass",
         "glosses": [
           "now",
-          "immediately"
+          "immediately",
+          "right away",
+          "right now"
         ],
         "pos": "adv",
         "notes": "",
@@ -4504,7 +4673,10 @@
         "id": "ffc727f64133",
         "word": "kovvaa",
         "glosses": [
-          "quick"
+          "quick",
+          "fast",
+          "rapid",
+          "speedy"
         ],
         "pos": "adj",
         "notes": "",
@@ -4518,7 +4690,8 @@
         "glosses": [
           "understand",
           "believe",
-          "think"
+          "think",
+          "thought"
         ],
         "pos": "verb",
         "notes": "",
@@ -4567,7 +4740,9 @@
         "id": "e77df8e009bb",
         "word": "thras",
         "glosses": [
-          "yet"
+          "yet",
+          "as of now",
+          "at the moment"
         ],
         "pos": "adv",
         "notes": "",
@@ -4579,7 +4754,8 @@
         "id": "35ce6344b6d3",
         "word": "azzacci",
         "glosses": [
-          "destroy"
+          "destroy",
+          "break"
         ],
         "pos": "verb",
         "notes": "",
@@ -4606,7 +4782,8 @@
         "id": "99174bd50539",
         "word": "veen",
         "glosses": [
-          "leave"
+          "leave",
+          "go"
         ],
         "pos": "verb",
         "notes": "",
@@ -4630,9 +4807,10 @@
       },
       {
         "id": "755a1a10270c",
-        "word": "vakrit, get",
+        "word": "vakrit",
         "glosses": [
-          "become"
+          "become",
+          "get"
         ],
         "pos": "verb",
         "notes": "",
@@ -4656,6 +4834,7 @@
         "id": "b3b9bd08f1a5",
         "word": "takeve",
         "glosses": [
+          "forward",
           "forwards"
         ],
         "pos": "adv",
@@ -4668,7 +4847,8 @@
         "id": "b55132b85939",
         "word": "mekeve",
         "glosses": [
-          "backward"
+          "backward",
+          "backwards"
         ],
         "pos": "adv",
         "notes": "",
@@ -4707,7 +4887,8 @@
         "word": "tevakon",
         "glosses": [
           "train",
-          "teach"
+          "teach",
+          "instruct"
         ],
         "pos": "verb",
         "notes": "",
@@ -4719,7 +4900,8 @@
         "id": "ea1e00c17f36",
         "word": "kieval",
         "glosses": [
-          "toward"
+          "toward",
+          "towards"
         ],
         "pos": "adp",
         "notes": "",
@@ -4731,7 +4913,7 @@
         "id": "dbba43ca6b34",
         "word": "telkevan",
         "glosses": [
-          "make the most of it"
+          "make the most of"
         ],
         "pos": "verb",
         "notes": "",
@@ -4768,7 +4950,8 @@
         "word": "tarrif",
         "glosses": [
           "show",
-          "display"
+          "display",
+          "exhibit"
         ],
         "pos": "verb",
         "notes": "",
@@ -4796,7 +4979,8 @@
         "id": "ac9146243497",
         "word": "novenian",
         "glosses": [
-          "take it back"
+          "take it back",
+          "take back"
         ],
         "pos": "verb",
         "notes": "",
@@ -4808,7 +4992,8 @@
         "id": "d06df8841667",
         "word": "kaln",
         "glosses": [
-          "knock"
+          "knock",
+          "announce your presence"
         ],
         "pos": "verb",
         "notes": "",
@@ -4820,7 +5005,8 @@
         "id": "4f3e873b487a",
         "word": "tirrakaa",
         "glosses": [
-          "hello"
+          "greetings",
+          "salutations"
         ],
         "pos": "intj",
         "notes": "Specifically a formal greeting, used with superiors",
@@ -4834,7 +5020,8 @@
         "id": "d3a27f3b17ad",
         "word": "nekta-kyev",
         "glosses": [
-          "something"
+          "something",
+          "some thing"
         ],
         "pos": "pron",
         "notes": "Word combination",
@@ -4846,7 +5033,8 @@
         "id": "ce2fb1bdfebd",
         "word": "nekta-venkalé",
         "glosses": [
-          "someone"
+          "someone",
+          "some one"
         ],
         "pos": "pron",
         "notes": "",
@@ -4872,7 +5060,8 @@
         "id": "579360dd5f30",
         "word": "vreshnek",
         "glosses": [
-          "scary"
+          "scary",
+          "terrifying"
         ],
         "pos": "adj",
         "notes": "",
@@ -4884,7 +5073,8 @@
         "id": "597ec6bc21cf",
         "word": "vokru-venkalé",
         "glosses": [
-          "yourself"
+          "yourself",
+          "your self"
         ],
         "pos": "pron",
         "notes": "",
@@ -4899,6 +5089,7 @@
       "salt": "050d67bdde482b0f3b2e653461f1c834",
       "hash": "049e2798e15ad599bf321b61dbcf715c99448ca9246a5a656a7a8e2d2be03862",
       "hint": ""
-    }
+    },
+    "source": "https://raw.githubusercontent.com/MaybeBirb/MagmosWiki/main/ConlangSupport/Magmosian.conlang.json"
   }
 }
