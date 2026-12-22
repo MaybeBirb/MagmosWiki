@@ -1,0 +1,4904 @@
+{
+  "format": "conlang-studio",
+  "version": 1,
+  "language": {
+    "name": "Magmosian",
+    "native_name": "Vorlanne",
+    "author": "Maybe Birb",
+    "description": "The language spoken by the Magmosians (or as they knew themselves, the Vorlans), of the planet Magmos 2.",
+    "notes": "Magmosians are the only “true” intelligent alien species documented by humanity, though are strictly classified, making very few aware of their existence. This was due to their discovery at the hands of the PCA. Allegedly, on the mining planet of Magmos 2 where the PCA was gathering resources for new craft, the Magmosians came out of the ground one day and politely asked the PCA to step aside in clear English so that they could take their place as the rightful rulers of the Rubicon system - and the universe. Now, Magmos holds the largest number of PCA forces anywhere short of Earth itself. Magmosians have never been seen without their augmentations that turn them into massive mechanical beasts with all kinds of weaponry, however autopsies reveal them to be massive, ape-like monsters with a rough underbelly not dissimilar to sharks, and rocky scales along the back closer to lizards. Despite their similarities to some earthen species, however, they aren’t really mammals, fish or lizards— their anatomy is unique enough to classify them as their own type of creature. \n\nThe MDF (Magmos Dominion Force) is the nation all Magmosians band under, a strictly fascist empire where all Magmosians are strictly monitored and brainwashed through propaganda, and those who are showing too many signs of defection die under suspicious circumstances. They’ve been noted for their plentiful and unique craft as well as their nature as natural engineers.\n\nAmong their biggest talents is their ability to reverse-engineer pretty much anything. They had already figured out the English language before the PCA were even aware of them, and had replicated and improved LCs only months into the war. As the biggest threat in the eyes of the PCA, they are a race you wouldn’t want to be up against under any circumstances, with troops deployed on Magmos calling it Planet Hell or Space Vietnam for shorthand.",
+    "grammar": {
+      "word_order": "SVO",
+      "adjective_position": "before",
+      "determiner_position": "before",
+      "numeral_position": "before",
+      "possessor_position": "before",
+      "adposition": "preposition",
+      "adverbial_position": "end",
+      "indirect_object": "before_object",
+      "articles": "words",
+      "copula": "word",
+      "negation": "particle_before",
+      "negation_particle": "vak",
+      "be_helper": "keep",
+      "infinitive": "particle_before",
+      "infinitive_particle": "et",
+      "question": "invert",
+      "question_particle": "",
+      "wh_position": "front",
+      "plural_after_numeral": true,
+      "adjective_agreement": true,
+      "pro_drop": false,
+      "capitalize": true,
+      "vowels": "a e i o u",
+      "preposition_cases": {},
+      "order_rules": []
+    },
+    "orthography": {
+      "ipa_rules": [],
+      "script_rules": [],
+      "show_ipa": false,
+      "show_script": false,
+      "script_font": "",
+      "script_font_size": 18,
+      "script_rtl": false
+    },
+    "rules": [
+      {
+        "id": "e43bc1871e64",
+        "name": "Dual Noun",
+        "pos": "noun",
+        "features": "du",
+        "kind": "prefix",
+        "affix": "ké-",
+        "replacement": "",
+        "position": "",
+        "condition": "always",
+        "condition_value": "",
+        "notes": "For dual plurality",
+        "enabled": true,
+        "keep_hyphen": true
+      },
+      {
+        "id": "5b11a16822cd",
+        "name": "Plural Noun",
+        "pos": "noun",
+        "features": "pl",
+        "kind": "prefix",
+        "affix": "va-",
+        "replacement": "",
+        "position": "",
+        "condition": "always",
+        "condition_value": "",
+        "notes": "General plural noun",
+        "enabled": true,
+        "keep_hyphen": true
+      },
+      {
+        "id": "54dce6275443",
+        "name": "Plural Adjective",
+        "pos": "adj",
+        "features": "pl",
+        "kind": "prefix",
+        "affix": "va-",
+        "replacement": "",
+        "position": "",
+        "condition": "always",
+        "condition_value": "",
+        "notes": "Used for emphasis, as a \"very\"",
+        "enabled": true,
+        "keep_hyphen": true
+      }
+    ],
+    "derivations": [
+      {
+        "id": "6eed247ad7c7",
+        "name": "-able",
+        "from_pos": "verb",
+        "to_pos": "adj",
+        "kind": "suffix",
+        "affix": "-kyr",
+        "replacement": "",
+        "position": "",
+        "condition": "always",
+        "condition_value": "",
+        "english": "~able",
+        "tag": "",
+        "notes": "",
+        "enabled": true,
+        "keep_hyphen": true
+      },
+      {
+        "id": "cdd4775a9f8d",
+        "name": "-ing",
+        "from_pos": "verb",
+        "to_pos": "verb",
+        "kind": "suffix",
+        "affix": "-kov",
+        "replacement": "",
+        "position": "",
+        "condition": "always",
+        "condition_value": "",
+        "english": "~ing",
+        "tag": "",
+        "notes": "",
+        "enabled": true,
+        "keep_hyphen": true
+      },
+      {
+        "id": "cfd6f32643ef",
+        "name": "-ly",
+        "from_pos": "adj",
+        "to_pos": "adv",
+        "kind": "suffix",
+        "affix": "-kae",
+        "replacement": "",
+        "position": "",
+        "condition": "always",
+        "condition_value": "",
+        "english": "~ly",
+        "tag": "",
+        "notes": "",
+        "enabled": true,
+        "keep_hyphen": true
+      }
+    ],
+    "custom_features": [],
+    "entries": [
+      {
+        "id": "ed3e23f69034",
+        "word": "hraov",
+        "glosses": [
+          "door",
+          "gate"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "c084fbd34dba",
+        "word": "palaven",
+        "glosses": [
+          "off"
+        ],
+        "pos": "adv",
+        "notes": "As in \"Get off\"",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "85196fb869ea",
+        "word": "stallier",
+        "glosses": [
+          "bother",
+          "disturb"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "3939fd86fa2f",
+        "word": "vreek",
+        "glosses": [
+          "open"
+        ],
+        "pos": "verb",
+        "notes": "As in \"Open this door\"",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "adj"
+        ]
+      },
+      {
+        "id": "7da779d3b15b",
+        "word": "ran",
+        "glosses": [
+          "rare"
+        ],
+        "pos": "adj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "f27aebcba93e",
+        "word": "vavreek",
+        "glosses": [
+          "close",
+          "shut"
+        ],
+        "pos": "verb",
+        "notes": "As in \"Close the door\"",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "e03746ef22cd",
+        "word": "kori",
+        "glosses": [
+          "about"
+        ],
+        "pos": "adp",
+        "notes": "As in \"So about that\"",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "0c8ef0d4f3a3",
+        "word": "riesev",
+        "glosses": [
+          "sex",
+          "intercourse"
+        ],
+        "pos": "verb",
+        "notes": "As in the action",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "noun"
+        ]
+      },
+      {
+        "id": "b52c25917988",
+        "word": "rook",
+        "glosses": [
+          "need"
+        ],
+        "pos": "noun",
+        "notes": "As in \"I have a need for speed\"",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "verb"
+        ]
+      },
+      {
+        "id": "c16f08c61e73",
+        "word": "kessav",
+        "glosses": [
+          "scar"
+        ],
+        "pos": "noun",
+        "notes": "Specifically lasting scars, not brief scratches or scuffs",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "verb"
+        ]
+      },
+      {
+        "id": "8e18ad782e43",
+        "word": "kalvassios",
+        "glosses": [
+          "resilient",
+          "able to persevere"
+        ],
+        "pos": "adj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "ee17031222db",
+        "word": "vreem",
+        "glosses": [
+          "go",
+          "leave and"
+        ],
+        "pos": "verb",
+        "notes": "As in \"Go cool off\"",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "84c466e8e94b",
+        "word": "sevkalé",
+        "glosses": [
+          "partner",
+          "crush"
+        ],
+        "pos": "noun",
+        "notes": "Connotates Boyfriend/Girlfriend, not yet proposed to or married to",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "0d430e7a6e41",
+        "word": "vaksee",
+        "glosses": [
+          "calm",
+          "chill"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "adj"
+        ]
+      },
+      {
+        "id": "0ff2dca02463",
+        "word": "kréseev",
+        "glosses": [
+          "calm",
+          "chill",
+          "relax"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "d1fa199e5258",
+        "word": "vakovvaa",
+        "glosses": [
+          "slow"
+        ],
+        "pos": "adj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "verb"
+        ]
+      },
+      {
+        "id": "64aeea7f66d5",
+        "word": "drakye",
+        "glosses": [
+          "tolerant",
+          "hard to bother"
+        ],
+        "pos": "adj",
+        "notes": "Usually connotates tolerance of bloodshed and gore",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "fd417ee35768",
+        "word": "kolven",
+        "glosses": [
+          "offer"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "e086322dab2e",
+        "word": "kolvan",
+        "glosses": [
+          "offer"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "205d759f43cb",
+        "word": "kolien",
+        "glosses": [
+          "request",
+          "requisition"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "8e80cecee60c",
+        "word": "kolian",
+        "glosses": [
+          "request"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "bca91c69e338",
+        "word": "vakralisev",
+        "glosses": [
+          "prude"
+        ],
+        "pos": "noun",
+        "notes": "Rough translation, often used as an insult against the Nothing class",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "3d9be11017f8",
+        "word": "véisse",
+        "glosses": [
+          "dear",
+          "love"
+        ],
+        "pos": "noun",
+        "notes": "To call partner. Some consider it informal or inappropriate, as it does not follow the cultural norm of using a real name as a sign of respect",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "e90ab62db710",
+        "word": "sekran",
+        "glosses": [
+          "else",
+          "otherwise"
+        ],
+        "pos": "adj",
+        "notes": "As in \"What else?\"",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "eb13c21225cc",
+        "word": "stellei",
+        "glosses": [
+          "distract",
+          "stall",
+          "influence"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "9058d4ebc641",
+        "word": "vaenkre",
+        "glosses": [
+          "council"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "c9714c6522ce",
+        "word": "srel",
+        "glosses": [
+          "such",
+          "so much"
+        ],
+        "pos": "det",
+        "notes": "Informal",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "5c153cabd853",
+        "word": "voktuel",
+        "glosses": [
+          "actual",
+          "true",
+          "real"
+        ],
+        "pos": "adj",
+        "notes": "Specifically used when contradicting someone. As in \"The actual killer is...\"",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "8092b6e6f8c3",
+        "word": "vlov",
+        "glosses": [
+          "again",
+          "once more"
+        ],
+        "pos": "adv",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "2f76037f8e78",
+        "word": "kyrisev",
+        "glosses": [
+          "pretty",
+          "fuckable"
+        ],
+        "pos": "adj",
+        "notes": "Extremely informal. As Magmosians seldom use physical compliments, this is usually only used intimately.",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "6995b98ff6ee",
+        "word": "ek",
+        "glosses": [
+          "be"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "e15566d9569d",
+        "word": "vek",
+        "glosses": [
+          "the",
+          "and",
+          "it",
+          "a"
+        ],
+        "pos": "det",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "noun",
+          "conj"
+        ]
+      },
+      {
+        "id": "2dc9a39c28b7",
+        "word": "riés",
+        "glosses": [
+          "flirt"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "821f56a4b438",
+        "word": "virta",
+        "glosses": [
+          "functional",
+          "operational"
+        ],
+        "pos": "adj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "06d60fa5a2a8",
+        "word": "hat",
+        "glosses": [
+          "stay",
+          "remain",
+          "keep being"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "cb5a6af56b90",
+        "word": "orver",
+        "glosses": [
+          "order",
+          "command"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "ce9aa910ab0f",
+        "word": "akkaré",
+        "glosses": [
+          "research",
+          "study"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "7db82d4867c5",
+        "word": "kraelov",
+        "glosses": [
+          "competent"
+        ],
+        "pos": "adj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "fd80bb314100",
+        "word": "selov",
+        "glosses": [
+          "permit"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "7debcd3a9ef7",
+        "word": "hol",
+        "glosses": [
+          "stuck",
+          "trapped"
+        ],
+        "pos": "adj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "9ba292e7a58a",
+        "word": "holett",
+        "glosses": [
+          "imprisoned"
+        ],
+        "pos": "adj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "38be401cd084",
+        "word": "tekit",
+        "glosses": [
+          "first"
+        ],
+        "pos": "adj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "cf8885b87341",
+        "word": "kos",
+        "glosses": [
+          "back",
+          "ass"
+        ],
+        "pos": "noun",
+        "notes": "The part of the body. \"Magmosians have spiks on their backs\".\n\nNote: Translation as \"ass\" is incorrect, but it is the closest equivalent.",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "514f8340378d",
+        "word": "rie",
+        "glosses": [
+          "touch",
+          "tap"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "7497bbbb49a9",
+        "word": "salveraath",
+        "glosses": [
+          "clutch-brother"
+        ],
+        "pos": "noun",
+        "notes": "Refers to a brother from a separate \"clutch\", as Magosian parents usually raise 3 families (or clutches) before retiring.",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "a3cae921461b",
+        "word": "salvaraath",
+        "glosses": [
+          "clutch-sister"
+        ],
+        "pos": "noun",
+        "notes": "Refers to a sister from a separate \"clutch\", as Magosian parents usually raise 3 families (or clutches) before retiring.",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "1a5616bfb7b9",
+        "word": "maklez",
+        "glosses": [
+          "claw"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "47251d7d0005",
+        "word": "kirra",
+        "glosses": [
+          "smoke"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "e640e66168a4",
+        "word": "veet",
+        "glosses": [
+          "bit",
+          "shred",
+          "piece"
+        ],
+        "pos": "noun",
+        "notes": "As in \"torn to bits/shreds/pieces\"",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "eda8f1cf3a0e",
+        "word": "kurvess",
+        "glosses": [
+          "arrange"
+        ],
+        "pos": "verb",
+        "notes": "As in \"that can be arranged\"",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "671a9fcb5bd6",
+        "word": "te",
+        "glosses": [
+          "one"
+        ],
+        "pos": "num",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "8abd22ed2707",
+        "word": "ka-te",
+        "glosses": [
+          "one"
+        ],
+        "pos": "det",
+        "notes": "Specifically used in cases of \"That is one big ship\"",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "af85e4f73204",
+        "word": "kr",
+        "glosses": [
+          "two"
+        ],
+        "pos": "num",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "3ddad0b6f1b1",
+        "word": "tek",
+        "glosses": [
+          "three"
+        ],
+        "pos": "num",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "06b0312da9a8",
+        "word": "kt",
+        "glosses": [
+          "four"
+        ],
+        "pos": "num",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "ec4605fcd335",
+        "word": "ht",
+        "glosses": [
+          "five"
+        ],
+        "pos": "num",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "22c5928d2cdd",
+        "word": "sek",
+        "glosses": [
+          "six"
+        ],
+        "pos": "num",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "b91dc0ebe407",
+        "word": "mk",
+        "glosses": [
+          "seven"
+        ],
+        "pos": "num",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "6477b9d5d5fd",
+        "word": "krt",
+        "glosses": [
+          "eight"
+        ],
+        "pos": "num",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "78908990bfb9",
+        "word": "srt",
+        "glosses": [
+          "nine"
+        ],
+        "pos": "num",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "603dbf56591e",
+        "word": "vrt",
+        "glosses": [
+          "ten"
+        ],
+        "pos": "num",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "5167631f6af5",
+        "word": "wst",
+        "glosses": [
+          "eleven"
+        ],
+        "pos": "num",
+        "notes": "Magmosians use base twelve.",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "974f66ad68e2",
+        "word": "wsk",
+        "glosses": [
+          "twelve"
+        ],
+        "pos": "num",
+        "notes": "Magmosians use base twelve.",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "f3a49af2e705",
+        "word": "feraux",
+        "glosses": [
+          "like",
+          "enjoy"
+        ],
+        "pos": "verb",
+        "notes": "As in \"I like it\"",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "57427ef30c6f",
+        "word": "kreva",
+        "glosses": [
+          "like"
+        ],
+        "pos": "adp",
+        "notes": "As in \"This tastes like chicken\"",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "f1a5f25ad724",
+        "word": "verent",
+        "glosses": [
+          "much"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "adj",
+          "adv"
+        ]
+      },
+      {
+        "id": "30379347df42",
+        "word": "terkov",
+        "glosses": [
+          "all",
+          "every"
+        ],
+        "pos": "adj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "pron"
+        ]
+      },
+      {
+        "id": "c7f0b5eace32",
+        "word": "tarkuv",
+        "glosses": [
+          "any"
+        ],
+        "pos": "adj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "adv",
+          "pron"
+        ]
+      },
+      {
+        "id": "39ee8fdebb98",
+        "word": "thross",
+        "glosses": [
+          "die",
+          "cause"
+        ],
+        "pos": "verb",
+        "notes": "Homophones",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "f61776c0cc9b",
+        "word": "skoss",
+        "glosses": [
+          "dead"
+        ],
+        "pos": "adj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "ecd55f929de9",
+        "word": "fereis",
+        "glosses": [
+          "hope"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "verb"
+        ]
+      },
+      {
+        "id": "3fdf8de504f8",
+        "word": "raov",
+        "glosses": [
+          "feel"
+        ],
+        "pos": "verb",
+        "notes": "As in \"Feel like I am\"",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "004aa347da30",
+        "word": "krovel",
+        "glosses": [
+          "of"
+        ],
+        "pos": "adp",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "14ec4910417a",
+        "word": "verran",
+        "glosses": [
+          "bring",
+          "brought"
+        ],
+        "pos": "verb",
+        "notes": "Seems to circumvent past tenses",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "f15551517cd7",
+        "word": "keneva",
+        "glosses": [
+          "back"
+        ],
+        "pos": "adv",
+        "notes": "As in \"Be back\"",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "6621fdbfda23",
+        "word": "telentevek",
+        "glosses": [
+          "entire"
+        ],
+        "pos": "adj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "db2da58a149c",
+        "word": "tark",
+        "glosses": [
+          "over",
+          "finished"
+        ],
+        "pos": "adj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "466c4f147202",
+        "word": "reik",
+        "glosses": [
+          "want"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "9a7af2ddc67e",
+        "word": "kedas",
+        "glosses": [
+          "seem"
+        ],
+        "pos": "verb",
+        "notes": "Also written \"kedass\" for \"seems\"",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "39e171c75810",
+        "word": "dekkear",
+        "glosses": [
+          "lot"
+        ],
+        "pos": "noun",
+        "notes": "As in \"Lot of them\"",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "3ada2af3aec3",
+        "word": "krey",
+        "glosses": [
+          "use"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "3bb288496d49",
+        "word": "aev",
+        "glosses": [
+          "expect"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "fd71ada85cdc",
+        "word": "ouvva",
+        "glosses": [
+          "prepare",
+          "ready"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "adj"
+        ]
+      },
+      {
+        "id": "893bafab7fb3",
+        "word": "falesp",
+        "glosses": [
+          "happy"
+        ],
+        "pos": "adj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "f3247d739e82",
+        "word": "hév",
+        "glosses": [
+          "make"
+        ],
+        "pos": "verb",
+        "notes": "As in \"Make me do it\"",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "479ced57c04a",
+        "word": "thar",
+        "glosses": [
+          "weapon"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "997c7648727d",
+        "word": "dren",
+        "glosses": [
+          "empty"
+        ],
+        "pos": "adj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "3b52f5fa71b7",
+        "word": "vel",
+        "glosses": [
+          "limp",
+          "wimpy"
+        ],
+        "pos": "adj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "f5207cf45d88",
+        "word": "venkalé",
+        "glosses": [
+          "person",
+          "individual"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "1a4676d2e107",
+        "word": "korevina",
+        "glosses": [
+          "how about this"
+        ],
+        "pos": "adv",
+        "notes": "Phrase, setting forth a proposition",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "c57c60d9c354",
+        "word": "vektus",
+        "glosses": [
+          "consider"
+        ],
+        "pos": "verb",
+        "notes": "As in \"I will consider it\"",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "3ee9dd335709",
+        "word": "voknan",
+        "glosses": [
+          "join"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "7ad7a6d3dd8c",
+        "word": "fés",
+        "glosses": [
+          "paint",
+          "paintjob"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "626a9bc57914",
+        "word": "tarktus",
+        "glosses": [
+          "anyone"
+        ],
+        "pos": "pron",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "9064bf515a90",
+        "word": "terktus",
+        "glosses": [
+          "everyone"
+        ],
+        "pos": "pron",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "d959af9f0557",
+        "word": "kaken",
+        "glosses": [
+          "there"
+        ],
+        "pos": "adv",
+        "notes": "As in \"He's over there\"",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "69cd459c61c0",
+        "word": "ashett",
+        "glosses": [
+          "prison",
+          "jail"
+        ],
+        "pos": "noun",
+        "notes": "Villarian is in one, that's why he taught this word",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "5960f0b842a5",
+        "word": "venkett",
+        "glosses": [
+          "prisoner",
+          "inmate"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "de18b2d4262b",
+        "word": "tesha",
+        "glosses": [
+          "free"
+        ],
+        "pos": "adj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "0d2633ba5e5c",
+        "word": "torvak",
+        "glosses": [
+          "boredom"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "bf96bdba731b",
+        "word": "torvakov",
+        "glosses": [
+          "boring"
+        ],
+        "pos": "adj",
+        "notes": "From torvak (boredom)",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "c44df452a614",
+        "word": "hev",
+        "glosses": [
+          "that",
+          "who"
+        ],
+        "pos": "pron",
+        "notes": "As in \"The one that launches HE shells\"",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "72ccc107ddfe",
+        "word": "tirrva",
+        "glosses": [
+          "meet"
+        ],
+        "pos": "verb",
+        "notes": "Coincidentally pronounced identically to tirrva (accountable)",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "80bfd2d085ec",
+        "word": "tirrva",
+        "glosses": [
+          "accountable"
+        ],
+        "pos": "adj",
+        "notes": "Rough translation. Coincidentally pronounced identically to tirrva (meet)",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "9561574261a7",
+        "word": "vekto",
+        "glosses": [
+          "close"
+        ],
+        "pos": "adj",
+        "notes": "As in distance, opposite of vakto (far)",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "4c8cf4807f29",
+        "word": "vakto",
+        "glosses": [
+          "far"
+        ],
+        "pos": "adj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "adv"
+        ]
+      },
+      {
+        "id": "c8e3b52231eb",
+        "word": "telvve",
+        "glosses": [
+          "base",
+          "fortress",
+          "outpost"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "061313e30d0e",
+        "word": "hirra",
+        "glosses": [
+          "interesting",
+          "fascinating"
+        ],
+        "pos": "adj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "35d54ea21a8d",
+        "word": "hévall",
+        "glosses": [
+          "occur",
+          "happen"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "1cf01e71dfd6",
+        "word": "kove",
+        "glosses": [
+          "here"
+        ],
+        "pos": "adv",
+        "notes": "As in \"Right here\"",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "d3058204af99",
+        "word": "torasanek",
+        "glosses": [
+          "idea"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "8303daa45afe",
+        "word": "vrath",
+        "glosses": [
+          "status"
+        ],
+        "pos": "noun",
+        "notes": "Unrelated to vrath (purpose), coincidentally spelled identically",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "bf3865c6ee3e",
+        "word": "vrath",
+        "glosses": [
+          "purpose"
+        ],
+        "pos": "noun",
+        "notes": "Unrelated to vrath (status), coincidentally spelled identically",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "c52fba3c45c4",
+        "word": "vrash",
+        "glosses": [
+          "handle",
+          "deal with"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "e1468cf3aebf",
+        "word": "téna",
+        "glosses": [
+          "look",
+          "search"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "ba91e57769a2",
+        "word": "tena",
+        "glosses": [
+          "look",
+          "appear"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "e70113cc61c7",
+        "word": "vakrass",
+        "glosses": [
+          "form"
+        ],
+        "pos": "noun",
+        "notes": "Used for fighting forms",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "4dc50c2e6c64",
+        "word": "vey",
+        "glosses": [
+          "or"
+        ],
+        "pos": "conj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "ef2008dfdc79",
+        "word": "tayva",
+        "glosses": [
+          "different"
+        ],
+        "pos": "adj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "60f1e415f0d0",
+        "word": "var ha",
+        "glosses": [
+          "safe"
+        ],
+        "pos": "adj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "c0be3f3ef9d2",
+        "word": "declavos",
+        "glosses": [
+          "dominion"
+        ],
+        "pos": "noun",
+        "notes": "Indirect translation",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "39ccd4ff3384",
+        "word": "jev vent",
+        "glosses": [
+          "keep"
+        ],
+        "pos": "verb",
+        "notes": "As in \"Keep it safe\"",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "258ce22ed89a",
+        "word": "krentor",
+        "glosses": [
+          "forget oneself"
+        ],
+        "pos": "verb",
+        "notes": "\"Ekrentor\" for \"to forget oneself\"",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "054ad2ceeb03",
+        "word": "hekrrav",
+        "glosses": [
+          "dismember",
+          "tear apart"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "16a35e3c865f",
+        "word": "vattelen",
+        "glosses": [
+          "specific",
+          "particular"
+        ],
+        "pos": "adj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "241692f341d2",
+        "word": "hirakk",
+        "glosses": [
+          "quiet"
+        ],
+        "pos": "adj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "fcba76947516",
+        "word": "herkk",
+        "glosses": [
+          "away"
+        ],
+        "pos": "adv",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "441f1745dd6f",
+        "word": "tevvk",
+        "glosses": [
+          "mean"
+        ],
+        "pos": "verb",
+        "notes": "As in \"What do you mean?\"",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "9b64d52b2670",
+        "word": "vasha vaketva",
+        "glosses": [
+          "philosophy"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "ea303aa31af1",
+        "word": "talravek",
+        "glosses": [
+          "reminder"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "e21f3b2c936c",
+        "word": "razzak",
+        "glosses": [
+          "war"
+        ],
+        "pos": "noun",
+        "notes": "A prolonged conflict",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "c35b7fd8a798",
+        "word": "ti",
+        "glosses": [
+          "let"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "4d0b5766cbaa",
+        "word": "vazakra",
+        "glosses": [
+          "surrender"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "noun"
+        ]
+      },
+      {
+        "id": "5e8d5e53d2e1",
+        "word": "vakatier",
+        "glosses": [
+          "surprise"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "verb"
+        ]
+      },
+      {
+        "id": "18ecbfb8f4b1",
+        "word": "kiaran",
+        "glosses": [
+          "after"
+        ],
+        "pos": "adp",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "conj"
+        ]
+      },
+      {
+        "id": "17b40db58617",
+        "word": "vrathett",
+        "glosses": [
+          "torture"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "verb"
+        ]
+      },
+      {
+        "id": "1ba8975fd667",
+        "word": "pettek",
+        "glosses": [
+          "feed",
+          "fed"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "3629a07b09a7",
+        "word": "vekkek",
+        "glosses": [
+          "food"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "35b440e819c7",
+        "word": "syel",
+        "glosses": [
+          "care"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "noun"
+        ]
+      },
+      {
+        "id": "615f7a403eac",
+        "word": "pettalé",
+        "glosses": [
+          "meat"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "85a25f07baa0",
+        "word": "kane",
+        "glosses": [
+          "assume",
+          "guess"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "c4336cd21484",
+        "word": "vakza",
+        "glosses": [
+          "peace"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "12157a4464e7",
+        "word": "narva",
+        "glosses": [
+          "start",
+          "begin"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "dc1bf98e99c1",
+        "word": "venner",
+        "glosses": [
+          "speak"
+        ],
+        "pos": "verb",
+        "notes": "As in \"His silence speaks volumes\"",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "faa44d09ad5e",
+        "word": "kles",
+        "glosses": [
+          "then"
+        ],
+        "pos": "adv",
+        "notes": "As in \"Well then\"",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "cb74cc21f6fa",
+        "word": "ven kraserr",
+        "glosses": [
+          "character"
+        ],
+        "pos": "noun",
+        "notes": "As in \"It's a matter of character\"",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "66e38c2f15fa",
+        "word": "yelv",
+        "glosses": [
+          "sorry",
+          "apologize"
+        ],
+        "pos": "adj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "verb"
+        ]
+      },
+      {
+        "id": "d9fb6283f7e0",
+        "word": "salven",
+        "glosses": [
+          "change"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "noun"
+        ]
+      },
+      {
+        "id": "b1bdf02c5e78",
+        "word": "fret",
+        "glosses": [
+          "come"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "fc6e3365c474",
+        "word": "vellekk",
+        "glosses": [
+          "discuss"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "48a32cdf1c2e",
+        "word": "veraath",
+        "glosses": [
+          "brother"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "e1c5dbb27cf7",
+        "word": "varaath",
+        "glosses": [
+          "sister"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "ea8beec4d3fc",
+        "word": "torvel",
+        "glosses": [
+          "tired"
+        ],
+        "pos": "adj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "162f92560f3a",
+        "word": "vels",
+        "glosses": [
+          "deserve"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "7a907be791d6",
+        "word": "vallass",
+        "glosses": [
+          "ask"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "a73a74d693ff",
+        "word": "vakdros",
+        "glosses": [
+          "never"
+        ],
+        "pos": "adv",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "fc300afa5db6",
+        "word": "vientel",
+        "glosses": [
+          "chance",
+          "opportunity"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "158acfa36d4f",
+        "word": "krie",
+        "glosses": [
+          "name",
+          "named"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "verb"
+        ]
+      },
+      {
+        "id": "42d520d280a6",
+        "word": "treava",
+        "glosses": [
+          "wait"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "0b646609ba26",
+        "word": "velress",
+        "glosses": [
+          "tell",
+          "inform"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "d7934ae33965",
+        "word": "terra",
+        "glosses": [
+          "head"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "eae5aab27abb",
+        "word": "aav",
+        "glosses": [
+          "eye"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "6666613281f1",
+        "word": "vaenkrov",
+        "glosses": [
+          "obligated"
+        ],
+        "pos": "adj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "b35f78736ff6",
+        "word": "soleir",
+        "glosses": [
+          "offense",
+          "disrespect"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "verb"
+        ]
+      },
+      {
+        "id": "00fabf334cea",
+        "word": "relloth",
+        "glosses": [
+          "counterproductive"
+        ],
+        "pos": "adj",
+        "notes": "Insult/expletive, offensiveness 1 of 16 (16 is worst)",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "d6771e22d703",
+        "word": "verr",
+        "glosses": [
+          "dumb"
+        ],
+        "pos": "adj",
+        "notes": "Displaying a lack of intelligence. Insult/expletive, offensiveness 2 of 16 (16 is worst)",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "4cbfc85f6b98",
+        "word": "valvesk",
+        "glosses": [
+          "overly cautious person"
+        ],
+        "pos": "noun",
+        "notes": "Derogatory term for someone overly cautious, considered a detriment to group efforts. Insult/expletive, offensiveness 3 of 16 (16 is worst)",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "951f1981739d",
+        "word": "tarranov",
+        "glosses": [
+          "sluggish",
+          "hesitant"
+        ],
+        "pos": "adj",
+        "notes": "Mockery of someone slow to act or decide, sometimes used for those who hesitate (\"Sluggard\"). Insult/expletive, offensiveness 4 of 16 (16 is worst)",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "6a133d8b2045",
+        "word": "thrakk",
+        "glosses": [
+          "idiot",
+          "dumbass"
+        ],
+        "pos": "noun",
+        "notes": "Someone who is worse than useless. Insult/expletive, offensiveness 5 of 16 (16 is worst)",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "b71058462a01",
+        "word": "sosok",
+        "glosses": [
+          "traitor",
+          "bitch"
+        ],
+        "pos": "noun",
+        "notes": "Non-slur. Insult/expletive, offensiveness 6 of 16 (16 is worst)",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "651bbc5d5c4a",
+        "word": "fierfek",
+        "glosses": [
+          "fuck"
+        ],
+        "pos": "verb",
+        "notes": "General expletive, used in the same contexts as \"fuck\". Insult/expletive, offensiveness 7 of 16 (16 is worst)",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "noun",
+          "intj"
+        ]
+      },
+      {
+        "id": "971a6d13a058",
+        "word": "levak",
+        "glosses": [
+          "shit",
+          "damn it"
+        ],
+        "pos": "noun",
+        "notes": "General expletive, used in the same contexts as \"shit\", can also be a \"damn it\". Insult/expletive, offensiveness 8 of 16 (16 is worst)",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "intj"
+        ]
+      },
+      {
+        "id": "a098f1a6869b",
+        "word": "nokvek",
+        "glosses": [
+          "get lost",
+          "leave my sight",
+          "fuck off"
+        ],
+        "pos": "verb",
+        "notes": "Derisive expletive, sometimes used about problems. Insult/expletive, offensiveness 9 of 16 (16 is worst)",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "intj"
+        ]
+      },
+      {
+        "id": "c9e40ab4c764",
+        "word": "jevek",
+        "glosses": [
+          "suck"
+        ],
+        "pos": "verb",
+        "notes": "Expletive meaning \"sucks\", or \"this sucks\" on its own. Insult/expletive, offensiveness 10 of 16 (16 is worst)",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "bacc1903dc5a",
+        "word": "vakdran",
+        "glosses": [
+          "failure",
+          "bastard"
+        ],
+        "pos": "noun",
+        "notes": "Expletive. Someone who fails to complete a task or follow through. Insult/expletive, offensiveness 11 of 16 (16 is worst)",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "dc1378d07439",
+        "word": "ferkra",
+        "glosses": [
+          "cheater",
+          "dishonorable individual",
+          "motherfucker",
+          "mf"
+        ],
+        "pos": "noun",
+        "notes": "Expletive. Particularly one who cheats in combat. Insult/expletive, offensiveness 12 of 16 (16 is worst)",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "7f9664abc2c2",
+        "word": "velthar",
+        "glosses": [
+          "weakling",
+          "pussy"
+        ],
+        "pos": "noun",
+        "notes": "Expletive. Insult for a weak or feeble individual (literally \"limp weapon\"). Insult/expletive, offensiveness 13 of 16 (16 is worst)",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "526e3de24c5a",
+        "word": "rathvek",
+        "glosses": [
+          "useless",
+          "fuckass"
+        ],
+        "pos": "adj",
+        "notes": "Expletive. A curse implying someone is \"as useless as a broken blade\". Insult/expletive, offensiveness 14 of 16 (16 is worst)",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "6b2d85f2372f",
+        "word": "krovthrak",
+        "glosses": [
+          "traitor"
+        ],
+        "pos": "noun",
+        "notes": "Expletive. A deeply cutting slur for a traitor or someone who betrays trust. Insult/expletive, offensiveness 15 of 16 (16 is worst)",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "3e6d2fde8d9b",
+        "word": "thranek",
+        "glosses": [
+          "coward",
+          "deserter"
+        ],
+        "pos": "noun",
+        "notes": "Expletive. A slur for someone who abandons comrades or flees from battle. Insult/expletive, offensiveness 16 of 16 (16 is worst)",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "f67b5b07afe3",
+        "word": "ket",
+        "glosses": [
+          "will",
+          "shall"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "367559da7dce",
+        "word": "kett",
+        "glosses": [
+          "would"
+        ],
+        "pos": "verb",
+        "notes": "From ket (will)",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "8f911806afd0",
+        "word": "tor",
+        "glosses": [
+          "when"
+        ],
+        "pos": "adv",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "conj"
+        ]
+      },
+      {
+        "id": "e249bcc398a0",
+        "word": "kai",
+        "glosses": [
+          "has",
+          "have",
+          "own",
+          "obtain"
+        ],
+        "pos": "verb",
+        "notes": "Add \"-kov\" for \"with\"",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "795e8abc579b",
+        "word": "kai-kov",
+        "glosses": [
+          "with"
+        ],
+        "pos": "adp",
+        "notes": "From kai (have) + -kov",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "28f071c6ca86",
+        "word": "der",
+        "glosses": [
+          "has"
+        ],
+        "pos": "verb",
+        "notes": "As in \"He has died\"",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "6c781a2aeb5e",
+        "word": "dra",
+        "glosses": [
+          "where"
+        ],
+        "pos": "adv",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "29cde2abf442",
+        "word": "tal",
+        "glosses": [
+          "why"
+        ],
+        "pos": "adv",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "d69976e3b330",
+        "word": "kan",
+        "glosses": [
+          "how"
+        ],
+        "pos": "adv",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "906811e7e645",
+        "word": "ten",
+        "glosses": [
+          "however",
+          "but"
+        ],
+        "pos": "conj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "adv"
+        ]
+      },
+      {
+        "id": "637d9f345f06",
+        "word": "tarkov",
+        "glosses": [
+          "another"
+        ],
+        "pos": "det",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "a1aae104c2e0",
+        "word": "vork",
+        "glosses": [
+          "if"
+        ],
+        "pos": "conj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "a2b5f6019ffb",
+        "word": "tear",
+        "glosses": [
+          "so"
+        ],
+        "pos": "adv",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "conj"
+        ]
+      },
+      {
+        "id": "44aa8e6baafd",
+        "word": "tai",
+        "glosses": [
+          "as",
+          "while"
+        ],
+        "pos": "conj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "1a2d3a231e99",
+        "word": "kerr",
+        "glosses": [
+          "is",
+          "was",
+          "are",
+          "am"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "c557f617284c",
+        "word": "et",
+        "glosses": [
+          "to"
+        ],
+        "pos": "adp",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "32d32725ab8b",
+        "word": "vet",
+        "glosses": [
+          "get"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "97d675bf1a39",
+        "word": "vat",
+        "glosses": [
+          "give"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "c361d5b062d1",
+        "word": "taer",
+        "glosses": [
+          "can",
+          "could"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "f133cff95d27",
+        "word": "taar",
+        "glosses": [
+          "might"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "93fb07ac7248",
+        "word": "vess",
+        "glosses": [
+          "for"
+        ],
+        "pos": "adp",
+        "notes": "As in \"For you\"",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "f4ecba15a679",
+        "word": "sekalav",
+        "glosses": [
+          "for"
+        ],
+        "pos": "adp",
+        "notes": "As in \"For a long time\"",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "1f8ad1caa5d1",
+        "word": "orav",
+        "glosses": [
+          "too"
+        ],
+        "pos": "adv",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "f706a41e929c",
+        "word": "tarkane",
+        "glosses": [
+          "maybe",
+          "perhaps"
+        ],
+        "pos": "adv",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "f1afef1de44d",
+        "word": "kad",
+        "glosses": [
+          "does"
+        ],
+        "pos": "verb",
+        "notes": "As in \"What does it do?\"",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "fca0fa8eef40",
+        "word": "tos",
+        "glosses": [
+          "does"
+        ],
+        "pos": "verb",
+        "notes": "As in \"Does he know?\"",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "dc0c5dc8c28c",
+        "word": "veknak",
+        "glosses": [
+          "than"
+        ],
+        "pos": "conj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "adp"
+        ]
+      },
+      {
+        "id": "599533d6cd2b",
+        "word": "ve",
+        "glosses": [
+          "he",
+          "him",
+          "his"
+        ],
+        "pos": "pron",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "det"
+        ]
+      },
+      {
+        "id": "5a7f71bb76d0",
+        "word": "va",
+        "glosses": [
+          "she",
+          "her",
+          "hers"
+        ],
+        "pos": "pron",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "det"
+        ]
+      },
+      {
+        "id": "f33ba3e664c3",
+        "word": "teov",
+        "glosses": [
+          "full"
+        ],
+        "pos": "adj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "9455d7e3be51",
+        "word": "vekrath",
+        "glosses": [
+          "this"
+        ],
+        "pos": "det",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "pron"
+        ]
+      },
+      {
+        "id": "06c96d13a355",
+        "word": "veknar",
+        "glosses": [
+          "that"
+        ],
+        "pos": "det",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "pron"
+        ]
+      },
+      {
+        "id": "c8823c9919f4",
+        "word": "nar",
+        "glosses": [
+          "end",
+          "finish"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "verb"
+        ]
+      },
+      {
+        "id": "698c386b778f",
+        "word": "vak",
+        "glosses": [
+          "no",
+          "not"
+        ],
+        "pos": "adj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "det",
+          "intj"
+        ]
+      },
+      {
+        "id": "70902119fb9a",
+        "word": "kav",
+        "glosses": [
+          "yes",
+          "indeed",
+          "agree"
+        ],
+        "pos": "intj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "verb"
+        ]
+      },
+      {
+        "id": "d972e547dc50",
+        "word": "kennek",
+        "glosses": [
+          "correct",
+          "justified"
+        ],
+        "pos": "adj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "95a5bd0338b8",
+        "word": "vekra",
+        "glosses": [
+          "I",
+          "me"
+        ],
+        "pos": "pron",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "222191f1569b",
+        "word": "vvekra",
+        "glosses": [
+          "we",
+          "us"
+        ],
+        "pos": "pron",
+        "notes": "From vekra (I/me)",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "8f77d895c27d",
+        "word": "vokru",
+        "glosses": [
+          "you"
+        ],
+        "pos": "pron",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "acb2d6ff265a",
+        "word": "vekras",
+        "glosses": [
+          "they",
+          "them",
+          "their"
+        ],
+        "pos": "pron",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "det"
+        ]
+      },
+      {
+        "id": "966b149966a6",
+        "word": "rath",
+        "glosses": [
+          "from",
+          "at"
+        ],
+        "pos": "adp",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "7fbbca4e1a87",
+        "word": "venras",
+        "glosses": [
+          "who",
+          "what"
+        ],
+        "pos": "pron",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "3f2821122e47",
+        "word": "avek",
+        "glosses": [
+          "anyway",
+          "regardless",
+          "well"
+        ],
+        "pos": "adv",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "50b54fd71f67",
+        "word": "kralvek",
+        "glosses": [
+          "nice"
+        ],
+        "pos": "adj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "6de6a7e8eb02",
+        "word": "threl",
+        "glosses": [
+          "help",
+          "assist"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "noun"
+        ]
+      },
+      {
+        "id": "a032e9c4dcaa",
+        "word": "vakthrall",
+        "glosses": [
+          "rude"
+        ],
+        "pos": "adj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "2261b3e5126e",
+        "word": "drass",
+        "glosses": [
+          "learn"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "06fc5df11930",
+        "word": "vakaa",
+        "glosses": [
+          "more"
+        ],
+        "pos": "adj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "adv"
+        ]
+      },
+      {
+        "id": "f6f7d08dfc61",
+        "word": "veika",
+        "glosses": [
+          "less"
+        ],
+        "pos": "adj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "adv"
+        ]
+      },
+      {
+        "id": "08f859a746c7",
+        "word": "kressar",
+        "glosses": [
+          "please"
+        ],
+        "pos": "adv",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "35be13b5dd31",
+        "word": "mektarr",
+        "glosses": [
+          "also",
+          "as well"
+        ],
+        "pos": "adv",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "dd6336f9a243",
+        "word": "vektus",
+        "glosses": [
+          "in",
+          "within",
+          "inside"
+        ],
+        "pos": "adp",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "0bebf81d9570",
+        "word": "vaktos",
+        "glosses": [
+          "out",
+          "outside"
+        ],
+        "pos": "adv",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "adp"
+        ]
+      },
+      {
+        "id": "34993dc3b4ee",
+        "word": "voktes",
+        "glosses": [
+          "through"
+        ],
+        "pos": "adp",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "1f34bb1751ce",
+        "word": "kros",
+        "glosses": [
+          "allow"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "92ad97c2e9ed",
+        "word": "vash",
+        "glosses": [
+          "true"
+        ],
+        "pos": "adj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "dfd6799fd61e",
+        "word": "tash",
+        "glosses": [
+          "well"
+        ],
+        "pos": "adv",
+        "notes": "As in \"I'm doing well\"",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "d197d4ac533e",
+        "word": "vikken",
+        "glosses": [
+          "enough"
+        ],
+        "pos": "adj",
+        "notes": "As in \"That's enough\"",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "pron"
+        ]
+      },
+      {
+        "id": "c257c2390fe8",
+        "word": "terrekav",
+        "glosses": [
+          "run out"
+        ],
+        "pos": "verb",
+        "notes": "As in \"We'll soon run out of ammo\"",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "7ac60b1039ea",
+        "word": "komtev",
+        "glosses": [
+          "other"
+        ],
+        "pos": "adj",
+        "notes": "As in \"What about the other one?\"",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "a1cea6193da1",
+        "word": "tieress",
+        "glosses": [
+          "normal",
+          "common"
+        ],
+        "pos": "adj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "ae565b2ff805",
+        "word": "mordekai",
+        "glosses": [
+          "weird"
+        ],
+        "pos": "adj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "9e5ccf4b18d2",
+        "word": "kevka",
+        "glosses": [
+          "should"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "de8cd9bfdc3d",
+        "word": "karkar",
+        "glosses": [
+          "because"
+        ],
+        "pos": "conj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "b1062d0afd5d",
+        "word": "kyervok",
+        "glosses": [
+          "just",
+          "simply",
+          "only"
+        ],
+        "pos": "adv",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "8f7792aab40d",
+        "word": "verkan",
+        "glosses": [
+          "general"
+        ],
+        "pos": "adj",
+        "notes": "As in \"In general\"",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "2efaeb6ef880",
+        "word": "havok",
+        "glosses": [
+          "very"
+        ],
+        "pos": "adv",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "ff1b6efd09b1",
+        "word": "vetokaa",
+        "glosses": [
+          "for example",
+          "such as"
+        ],
+        "pos": "adv",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "09932ec1eec5",
+        "word": "kerrevan",
+        "glosses": [
+          "almost"
+        ],
+        "pos": "adv",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "2d836b5223a0",
+        "word": "vakrev",
+        "glosses": [
+          "until"
+        ],
+        "pos": "conj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "adp"
+        ]
+      },
+      {
+        "id": "89fb6eb819f4",
+        "word": "vekran",
+        "glosses": [
+          "try",
+          "attempt"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "noun"
+        ]
+      },
+      {
+        "id": "67dc298c757f",
+        "word": "venerath",
+        "glosses": [
+          "especially"
+        ],
+        "pos": "adv",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "ce4cab921039",
+        "word": "evthral",
+        "glosses": [
+          "despite"
+        ],
+        "pos": "adp",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "0742fe8b3e6d",
+        "word": "nekta",
+        "glosses": [
+          "some"
+        ],
+        "pos": "det",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "adj"
+        ]
+      },
+      {
+        "id": "a4869cb9137d",
+        "word": "reavek",
+        "glosses": [
+          "except",
+          "besides",
+          "unless"
+        ],
+        "pos": "adp",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "conj"
+        ]
+      },
+      {
+        "id": "0bba894909b9",
+        "word": "tokra",
+        "glosses": [
+          "apparently"
+        ],
+        "pos": "adv",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "b107bb2da347",
+        "word": "ketva",
+        "glosses": [
+          "proof",
+          "prove"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "verb"
+        ]
+      },
+      {
+        "id": "c9d2ad933944",
+        "word": "raknar",
+        "glosses": [
+          "water"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "e527348437f9",
+        "word": "kyev",
+        "glosses": [
+          "thing"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "3c298f7f1046",
+        "word": "kardra",
+        "glosses": [
+          "planet"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "5462e8cbfc39",
+        "word": "talvek",
+        "glosses": [
+          "craft",
+          "machine",
+          "ship"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "d6716841fcfe",
+        "word": "thralvek",
+        "glosses": [
+          "unit"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "b238f54a2f60",
+        "word": "thrasak",
+        "glosses": [
+          "flames",
+          "fire"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "6b4a6e3d5eee",
+        "word": "thravok",
+        "glosses": [
+          "warrior"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "5bfabb32ddb4",
+        "word": "valket",
+        "glosses": [
+          "sir"
+        ],
+        "pos": "noun",
+        "notes": "\"High-ranking officer\", generally respectful. Used as mockery to low-ranking grunts",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "d1fa611f0c1b",
+        "word": "kralket",
+        "glosses": [
+          "leader"
+        ],
+        "pos": "noun",
+        "notes": "Synonym of voyelt",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "dd9544964453",
+        "word": "voyelt",
+        "glosses": [
+          "leader"
+        ],
+        "pos": "noun",
+        "notes": "Synonym of kralket",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "80cfed1454e4",
+        "word": "drakar",
+        "glosses": [
+          "human"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "adj"
+        ]
+      },
+      {
+        "id": "1cd04b953e46",
+        "word": "vaen",
+        "glosses": [
+          "honest",
+          "fair"
+        ],
+        "pos": "adj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "d8d12b0d4372",
+        "word": "vean",
+        "glosses": [
+          "trust"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "verb"
+        ]
+      },
+      {
+        "id": "b42a86504d4a",
+        "word": "kyen",
+        "glosses": [
+          "loyal"
+        ],
+        "pos": "adj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "bbae0ef88765",
+        "word": "vill",
+        "glosses": [
+          "precise"
+        ],
+        "pos": "adj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "fe6455fa4e82",
+        "word": "takraf",
+        "glosses": [
+          "room"
+        ],
+        "pos": "noun",
+        "notes": "As in \"Here's your room\"",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "16ab11b5ef44",
+        "word": "vella",
+        "glosses": [
+          "time"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "f5af8e773aab",
+        "word": "ciaran",
+        "glosses": [
+          "before"
+        ],
+        "pos": "adp",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "conj"
+        ]
+      },
+      {
+        "id": "74a07a9dc859",
+        "word": "pervak",
+        "glosses": [
+          "long"
+        ],
+        "pos": "adj",
+        "notes": "As in \"A long time\" or \"A long trail\"",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "e63e989b0eb8",
+        "word": "terriak",
+        "glosses": [
+          "eventually"
+        ],
+        "pos": "adv",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "06d11661bc1d",
+        "word": "kethaer",
+        "glosses": [
+          "small",
+          "tiny"
+        ],
+        "pos": "adj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "ccdf5d7bebe7",
+        "word": "kethoran",
+        "glosses": [
+          "large",
+          "big",
+          "huge",
+          "giant",
+          "gigantic"
+        ],
+        "pos": "adj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "769870c04058",
+        "word": "kakron",
+        "glosses": [
+          "amount"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "3533deae1592",
+        "word": "vrekan",
+        "glosses": [
+          "problem"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "88a6b8b4cd51",
+        "word": "arvek",
+        "glosses": [
+          "each other"
+        ],
+        "pos": "pron",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "8f6a36129430",
+        "word": "vekrethal",
+        "glosses": [
+          "seem to be"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "75592a5ec411",
+        "word": "ferma",
+        "glosses": [
+          "body"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "9cb94c7a7bbe",
+        "word": "thrass",
+        "glosses": [
+          "kill"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "89aad1f4c8fc",
+        "word": "thraa",
+        "glosses": [
+          "attack"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "noun"
+        ]
+      },
+      {
+        "id": "b4f486e67086",
+        "word": "komvar",
+        "glosses": [
+          "target"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "verb"
+        ]
+      },
+      {
+        "id": "01dfc670ea08",
+        "word": "krath",
+        "glosses": [
+          "distance"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "04c8703710d5",
+        "word": "drath",
+        "glosses": [
+          "line",
+          "lineage"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "bc8a60b0c919",
+        "word": "vekraath",
+        "glosses": [
+          "brethren",
+          "comrades",
+          "friends"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "5812abc0439c",
+        "word": "vaux",
+        "glosses": [
+          "machine"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "0fe12ea652e4",
+        "word": "vaenkev",
+        "glosses": [
+          "honor"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "fb4ec4dcf399",
+        "word": "rian",
+        "glosses": [
+          "shoot"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "7c1880d1c231",
+        "word": "tavak",
+        "glosses": [
+          "assess",
+          "identify"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "755db49e99cd",
+        "word": "eyvek",
+        "glosses": [
+          "area",
+          "location"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "6983460369d9",
+        "word": "kieran",
+        "glosses": [
+          "scan"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "noun"
+        ]
+      },
+      {
+        "id": "992086038994",
+        "word": "dask",
+        "glosses": [
+          "infiltrator"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "425fcdefb6d6",
+        "word": "veiliev",
+        "glosses": [
+          "temperature"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "68bb59daf2f8",
+        "word": "kovarek",
+        "glosses": [
+          "unit"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "6103655b6f72",
+        "word": "lokov",
+        "glosses": [
+          "view",
+          "watch"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "0e9d01941d90",
+        "word": "pervok",
+        "glosses": [
+          "anyone"
+        ],
+        "pos": "pron",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "d77e684f08e7",
+        "word": "velekov",
+        "glosses": [
+          "job",
+          "task"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "f4e972762a6f",
+        "word": "kraek",
+        "glosses": [
+          "elite"
+        ],
+        "pos": "adj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "noun"
+        ]
+      },
+      {
+        "id": "441d4ff74571",
+        "word": "threil",
+        "glosses": [
+          "damage"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "verb"
+        ]
+      },
+      {
+        "id": "0a6051cf5eed",
+        "word": "vesp",
+        "glosses": [
+          "emotion",
+          "emotional"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "adj"
+        ]
+      },
+      {
+        "id": "505529a63ad1",
+        "word": "vespak",
+        "glosses": [
+          "angry"
+        ],
+        "pos": "adj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "ae1407432171",
+        "word": "tirrak",
+        "glosses": [
+          "hello",
+          "hi",
+          "greetings",
+          "good day"
+        ],
+        "pos": "intj",
+        "notes": "Greeting",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "1a7cac7e74a5",
+        "word": "narkav",
+        "glosses": [
+          "goodbye",
+          "bye"
+        ],
+        "pos": "adv",
+        "notes": "Farewell",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "aacb008c9bb6",
+        "word": "draskar",
+        "glosses": [
+          "fallen"
+        ],
+        "pos": "adj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "31eda3a57edc",
+        "word": "krass",
+        "glosses": [
+          "important",
+          "priority"
+        ],
+        "pos": "adj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "noun"
+        ]
+      },
+      {
+        "id": "514f17539294",
+        "word": "vrath",
+        "glosses": [
+          "pain"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "a7636988077f",
+        "word": "vekralis",
+        "glosses": [
+          "beautiful"
+        ],
+        "pos": "adj",
+        "notes": "Scenery/objects only",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "5e53b61bb248",
+        "word": "falek",
+        "glosses": [
+          "good"
+        ],
+        "pos": "adj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "92be042ee974",
+        "word": "forlak",
+        "glosses": [
+          "fine",
+          "alright"
+        ],
+        "pos": "adj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "0827ef25c439",
+        "word": "vekar",
+        "glosses": [
+          "please"
+        ],
+        "pos": "adv",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "8edac245b90e",
+        "word": "kevak",
+        "glosses": [
+          "thanks"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "0100e26c2292",
+        "word": "vendros",
+        "glosses": [
+          "exist"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "58374c7115ad",
+        "word": "sev",
+        "glosses": [
+          "love",
+          "romantically interested"
+        ],
+        "pos": "adj",
+        "notes": "Can be noun",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "noun",
+          "verb"
+        ]
+      },
+      {
+        "id": "0389c2a2f71e",
+        "word": "vieken",
+        "glosses": [
+          "cute"
+        ],
+        "pos": "adj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "9a744ccba215",
+        "word": "tessentev",
+        "glosses": [
+          "luxurious"
+        ],
+        "pos": "adj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "ad69e6d47777",
+        "word": "kerva",
+        "glosses": [
+          "efficient"
+        ],
+        "pos": "adj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "5a32eecc3808",
+        "word": "vekkava",
+        "glosses": [
+          "worry",
+          "concern"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "verb"
+        ]
+      },
+      {
+        "id": "0b9414fb7987",
+        "word": "torakav",
+        "glosses": [
+          "careful"
+        ],
+        "pos": "adj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "329f46c7194f",
+        "word": "veekaar",
+        "glosses": [
+          "feel"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "10fb6a35c6e4",
+        "word": "arakav",
+        "glosses": [
+          "weak",
+          "pathetic",
+          "scrawny"
+        ],
+        "pos": "adj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "2c47053ea717",
+        "word": "arakaven",
+        "glosses": [
+          "weakness"
+        ],
+        "pos": "noun",
+        "notes": "From arakav (weak)",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "7e302efec789",
+        "word": "erkeven",
+        "glosses": [
+          "strong",
+          "strength"
+        ],
+        "pos": "adj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "noun"
+        ]
+      },
+      {
+        "id": "13b171cb3fa4",
+        "word": "yettev",
+        "glosses": [
+          "curious"
+        ],
+        "pos": "adj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "c988526d4a0e",
+        "word": "yettevre",
+        "glosses": [
+          "curiosity"
+        ],
+        "pos": "noun",
+        "notes": "From yettev (curious)",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "75665611c829",
+        "word": "krei",
+        "glosses": [
+          "easy"
+        ],
+        "pos": "adj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "5c5446714735",
+        "word": "hovel",
+        "glosses": [
+          "rest"
+        ],
+        "pos": "verb",
+        "notes": "As in \"Rest easy\"",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "noun"
+        ]
+      },
+      {
+        "id": "423359b6ee45",
+        "word": "thrall",
+        "glosses": [
+          "do"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "35762029cc1a",
+        "word": "vashar",
+        "glosses": [
+          "see"
+        ],
+        "pos": "verb",
+        "notes": "Unrelated to vashar (must), coincidentally identical",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "545b7be31e2d",
+        "word": "vashar",
+        "glosses": [
+          "must"
+        ],
+        "pos": "verb",
+        "notes": "Unrelated to vashar (see), coincidentally identical",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "54ce0d5fefa1",
+        "word": "kass",
+        "glosses": [
+          "now",
+          "immediately"
+        ],
+        "pos": "adv",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "ffc727f64133",
+        "word": "kovvaa",
+        "glosses": [
+          "quick"
+        ],
+        "pos": "adj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "78abf86f421b",
+        "word": "talras",
+        "glosses": [
+          "understand",
+          "believe",
+          "think"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "02d07097fff9",
+        "word": "velless",
+        "glosses": [
+          "speak",
+          "say"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "3f89126e3c58",
+        "word": "talik",
+        "glosses": [
+          "know"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "29c8a32a6855",
+        "word": "threk",
+        "glosses": [
+          "soon"
+        ],
+        "pos": "adv",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "e77df8e009bb",
+        "word": "thras",
+        "glosses": [
+          "yet"
+        ],
+        "pos": "adv",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "35ce6344b6d3",
+        "word": "azzacci",
+        "glosses": [
+          "destroy"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "333ab40f37fb",
+        "word": "azzak",
+        "glosses": [
+          "fight"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "noun"
+        ]
+      },
+      {
+        "id": "99174bd50539",
+        "word": "veen",
+        "glosses": [
+          "leave"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "566d98b14f77",
+        "word": "kavrak",
+        "glosses": [
+          "forge",
+          "create",
+          "make"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "755a1a10270c",
+        "word": "vakrit, get",
+        "glosses": [
+          "become"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "cc4531f34830",
+        "word": "velak",
+        "glosses": [
+          "move"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "b3b9bd08f1a5",
+        "word": "takeve",
+        "glosses": [
+          "forwards"
+        ],
+        "pos": "adv",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "b55132b85939",
+        "word": "mekeve",
+        "glosses": [
+          "backward"
+        ],
+        "pos": "adv",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "e9975066b9b7",
+        "word": "pier",
+        "glosses": [
+          "walk"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "d49611ff1831",
+        "word": "pavlov",
+        "glosses": [
+          "come back",
+          "return",
+          "come again"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "5b001b4321ef",
+        "word": "tevakon",
+        "glosses": [
+          "train",
+          "teach"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "ea1e00c17f36",
+        "word": "kieval",
+        "glosses": [
+          "toward"
+        ],
+        "pos": "adp",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "dbba43ca6b34",
+        "word": "telkevan",
+        "glosses": [
+          "make the most of it"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "b7cbcea541cd",
+        "word": "travek",
+        "glosses": [
+          "goal"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "8c66cde6d65d",
+        "word": "parrier",
+        "glosses": [
+          "stand"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "778af9d2edbd",
+        "word": "tarrif",
+        "glosses": [
+          "show",
+          "display"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "363bd5f2298b",
+        "word": "vartakav",
+        "glosses": [
+          "doubt",
+          "question"
+        ],
+        "pos": "noun",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": "",
+        "also_pos": [
+          "verb"
+        ]
+      },
+      {
+        "id": "ac9146243497",
+        "word": "novenian",
+        "glosses": [
+          "take it back"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "d06df8841667",
+        "word": "kaln",
+        "glosses": [
+          "knock"
+        ],
+        "pos": "verb",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "4f3e873b487a",
+        "word": "tirrakaa",
+        "glosses": [
+          "hello"
+        ],
+        "pos": "intj",
+        "notes": "Specifically a formal greeting, used with superiors",
+        "tags": [
+          "Formal"
+        ],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "d3a27f3b17ad",
+        "word": "nekta-kyev",
+        "glosses": [
+          "something"
+        ],
+        "pos": "pron",
+        "notes": "Word combination",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "ce2fb1bdfebd",
+        "word": "nekta-venkalé",
+        "glosses": [
+          "someone"
+        ],
+        "pos": "pron",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "716a37a1c048",
+        "word": "nekta-han",
+        "glosses": [
+          "somehow"
+        ],
+        "pos": "adv",
+        "notes": "Englishism; not proper. Use \"in some way\" if possible",
+        "tags": [
+          "Englishism"
+        ],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "579360dd5f30",
+        "word": "vreshnek",
+        "glosses": [
+          "scary"
+        ],
+        "pos": "adj",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      },
+      {
+        "id": "597ec6bc21cf",
+        "word": "vokru-venkalé",
+        "glosses": [
+          "yourself"
+        ],
+        "pos": "pron",
+        "notes": "",
+        "tags": [],
+        "irregular": {},
+        "pronunciation": ""
+      }
+    ],
+    "lock": {
+      "method": "pbkdf2-sha256",
+      "iterations": 200000,
+      "salt": "050d67bdde482b0f3b2e653461f1c834",
+      "hash": "049e2798e15ad599bf321b61dbcf715c99448ca9246a5a656a7a8e2d2be03862",
+      "hint": ""
+    }
+  }
+}
